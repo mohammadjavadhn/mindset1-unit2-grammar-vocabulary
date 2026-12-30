@@ -1,0 +1,3184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mindset for IELTS – Unit 2: Grammar &amp; Vocabulary</title>
+<style>
+/* ==========================================================================
+   DESIGN SYSTEM & CSS CUSTOM PROPERTIES
+   ========================================================================== */
+:root {
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --border: #cbd5e1;
+  --border-strong: #94a3b8;
+  --text: #0f172a;
+  --muted: #475569;
+  --primary: #1d4ed8;
+  --primary-hover: #1e40af;
+  --primary-soft: #dbeafe;
+  --sky: #0284c7;
+  --sky-soft: #e0f2fe;
+  --emerald: #059669;
+  --emerald-soft: #d1fae5;
+  --red: #dc2626;
+  --red-soft: #fee2e2;
+  --amber: #d97706;
+  --amber-soft: #fef3c7;
+  --telegram: #229ED9;
+  --telegram-hover: #1b8ec4;
+  --shadow-sm: 0 1px 2px rgba(15,23,42,0.06);
+  --shadow: 0 4px 12px rgba(15,23,42,0.08);
+  --shadow-lg: 0 12px 28px rgba(15,23,42,0.12);
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface-2: #0f172a;
+  --border: #334155;
+  --border-strong: #475569;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --primary: #60a5fa;
+  --primary-hover: #93c5fd;
+  --primary-soft: #1e3a8a;
+  --sky: #38bdf8;
+  --sky-soft: #0c4a6e;
+  --emerald: #10b981;
+  --emerald-soft: rgba(16,185,129,0.18);
+  --red: #f87171;
+  --red-soft: rgba(248,113,113,0.18);
+  --amber: #fbbf24;
+  --amber-soft: rgba(251,191,36,0.18);
+  --telegram: #229ED9;
+  --telegram-hover: #38aef0;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
+  --shadow: 0 4px 14px rgba(0,0,0,0.35);
+  --shadow-lg: 0 14px 32px rgba(0,0,0,0.45);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Light Copy/Paste Guard strictly on prompts/passages/word banks */
+.guard-copy {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Buttons */
+button, .btn {
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: var(--radius-sm);
+  padding: 8px 14px;
+  min-height: 40px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background 0.15s, border-color 0.15s, transform 0.08s, box-shadow 0.15s;
+  text-decoration: none;
+}
+button:hover, .btn:hover { background: var(--surface-2); border-color: var(--border-strong); }
+button:active, .btn:active { transform: translateY(1px); }
+button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+[data-theme="dark"] .btn-primary { color: #0f172a; }
+.btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+.btn-emerald { background: var(--emerald); border-color: var(--emerald); color: #ffffff; }
+.btn-emerald:hover { filter: brightness(0.94); }
+.btn-amber { background: var(--amber-soft); border-color: var(--amber); color: var(--text); }
+.btn-red { background: var(--red-soft); border-color: var(--red); color: var(--red); }
+.btn-telegram {
+  background: var(--telegram);
+  border-color: var(--telegram);
+  color: #ffffff;
+}
+.btn-telegram:hover { background: var(--telegram-hover); border-color: var(--telegram-hover); }
+.btn-sm { padding: 5px 10px; min-height: 32px; font-size: 0.82rem; }
+.btn-icon { padding: 6px 10px; min-width: 40px; }
+
+/* In-app browser banner */
+.inapp-banner {
+  background: var(--amber-soft);
+  color: var(--text);
+  border-bottom: 1px solid var(--amber);
+  padding: 8px 16px;
+  font-size: 0.84rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.inapp-banner button { min-height: 28px; padding: 2px 8px; font-size: 0.78rem; }
+
+/* Sticky Top Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.header-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 10px 14px 8px;
+}
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.brand-block { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.course-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+.site-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.name-badge {
+  background: var(--sky-soft);
+  border-color: var(--sky);
+  color: var(--text);
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  min-height: 34px;
+  border-radius: 999px;
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.progress-row {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.progress-track {
+  flex: 1;
+  height: 8px;
+  background: var(--bg);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--primary), var(--sky));
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+/* Audio Settings Bar */
+.audio-bar {
+  background: var(--surface-2);
+  border-top: 1px solid var(--border);
+  padding: 8px 14px;
+}
+.audio-bar-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.84rem;
+}
+.audio-bar select {
+  font-family: inherit;
+  font-size: 0.84rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 8px;
+  min-height: 34px;
+  max-width: 240px;
+}
+.voice-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--emerald-soft);
+  color: var(--emerald);
+}
+.speed-group { display: inline-flex; gap: 3px; }
+.speed-btn {
+  min-height: 30px;
+  padding: 3px 8px;
+  font-size: 0.78rem;
+}
+.speed-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+[data-theme="dark"] .speed-btn.active { color: #0f172a; }
+
+/* Speaker button */
+.speak-btn {
+  min-height: 26px;
+  min-width: 26px;
+  padding: 2px 5px;
+  font-size: 0.82rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--primary);
+  line-height: 1;
+  flex-shrink: 0;
+}
+.speak-btn:hover { background: var(--primary-soft); border-color: var(--primary); }
+.speak-btn.speaking {
+  animation: speakPulse 0.9s infinite ease-in-out;
+  background: var(--primary-soft);
+  border-color: var(--primary);
+}
+@keyframes speakPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+}
+
+/* Main Container */
+.container {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 16px 14px 36px;
+  flex: 1;
+}
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow);
+  margin-bottom: 16px;
+}
+
+/* Welcome Card */
+.welcome-card {
+  background: linear-gradient(135deg, var(--surface) 0%, var(--primary-soft) 100%);
+  border-color: var(--primary);
+}
+.welcome-card h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.welcome-card p { margin: 0 0 12px; color: var(--muted); font-size: 0.92rem; }
+.welcome-form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.welcome-form input {
+  flex: 1;
+  min-width: 190px;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+/* Stepper Bar */
+.stepper-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 4px 2px 10px;
+  margin-bottom: 8px;
+  scrollbar-width: thin;
+}
+.step-pill {
+  min-height: 36px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.step-pill.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+[data-theme="dark"] .step-pill.active { color: #0f172a; }
+.step-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border-strong);
+}
+.step-dot.done-good { background: var(--emerald); }
+.step-dot.done-mid { background: var(--amber); }
+.step-dot.in-prog { background: var(--sky); }
+
+/* Exercise Card Header */
+.ex-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+}
+.ex-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+.ex-num-badge {
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+.pts-badge {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+.score-pill {
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.score-pill.good { background: var(--emerald-soft); color: var(--emerald); }
+.score-pill.mid { background: var(--amber-soft); color: var(--amber); }
+.score-pill.low { background: var(--red-soft); color: var(--red); }
+.ex-title { margin: 0; font-size: 1.2rem; font-weight: 800; }
+.ex-desc { margin: 6px 0 0; font-size: 0.92rem; color: var(--muted); }
+
+/* Hint / Tip / Feedback Boxes */
+.hint-box, .tip-box, .rules-box {
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  font-size: 0.89rem;
+  margin: 12px 0;
+  border: 1px solid var(--border);
+}
+.hint-box { background: var(--amber-soft); border-color: var(--amber); }
+.tip-box { background: var(--sky-soft); border-color: var(--sky); }
+.rules-box { background: var(--surface-2); border-color: var(--border-strong); }
+.rules-box ul { margin: 6px 0 0; padding-left: 20px; }
+.rules-box li { margin-bottom: 4px; }
+
+/* Word Bank Chips */
+.word-bank {
+  background: var(--surface-2);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius);
+  padding: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.bank-chip-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background: var(--surface);
+  border: 1.5px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 3px 6px 3px 12px;
+  transition: border-color 0.15s, background 0.15s, opacity 0.15s;
+}
+.bank-chip-wrap.selected {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--primary-soft);
+}
+.bank-chip-wrap.used { opacity: 0.42; }
+.bank-chip-btn {
+  border: none;
+  background: transparent;
+  padding: 4px 4px 4px 0;
+  min-height: 30px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  text-align: left;
+}
+.bank-chip-btn:hover { background: transparent; border: none; }
+
+/* Blank Slot for Tap-to-Place */
+.slot-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 118px;
+  min-height: 34px;
+  padding: 3px 12px;
+  margin: 2px 4px;
+  border-radius: 8px;
+  border: 1.5px dashed var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+  vertical-align: middle;
+}
+.slot-btn.active {
+  box-shadow: 0 0 0 3px var(--primary-soft);
+  border-style: solid;
+}
+.slot-btn.filled {
+  border-style: solid;
+  background: var(--surface);
+  border-color: var(--primary);
+  color: var(--text);
+}
+.slot-btn.correct {
+  background: var(--emerald-soft);
+  border-color: var(--emerald);
+  color: var(--emerald);
+}
+.slot-btn.wrong {
+  background: var(--red-soft);
+  border-color: var(--red);
+  color: var(--red);
+}
+.slot-btn.wide { min-width: 220px; width: 100%; justify-content: flex-start; text-align: left; }
+
+/* Question Item Rows */
+.q-item {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+.q-item.is-correct { border-color: var(--emerald); background: var(--emerald-soft); }
+.q-item.is-wrong { border-color: var(--red); background: var(--red-soft); }
+.q-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.q-text { flex: 1; font-size: 0.97rem; line-height: 1.75; }
+.q-num { font-weight: 800; color: var(--primary); margin-right: 4px; }
+.q-feedback {
+  margin-top: 6px;
+  font-size: 0.84rem;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--surface);
+  border-left: 3px solid var(--amber);
+}
+.q-feedback.ok { border-left-color: var(--emerald); color: var(--emerald); }
+.q-feedback.err { border-left-color: var(--red); }
+
+/* Inline Choice Pills (Ex 3 & Ex 5) */
+.choice-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 2px 4px;
+  margin: 0 2px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  vertical-align: middle;
+}
+.choice-pill {
+  min-height: 28px;
+  padding: 2px 10px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text);
+}
+.choice-pill:hover { background: var(--primary-soft); }
+.choice-pill.selected {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+[data-theme="dark"] .choice-pill.selected { color: #0f172a; }
+.choice-pill.correct {
+  background: var(--emerald);
+  color: #ffffff;
+  border-color: var(--emerald);
+}
+.choice-pill.wrong {
+  background: var(--red);
+  color: #ffffff;
+  border-color: var(--red);
+}
+.story-box {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  font-size: 0.98rem;
+  line-height: 2.15;
+}
+
+/* Ex 4 Categories Grid */
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+@media (max-width: 600px) {
+  .cat-grid { grid-template-columns: 1fr; }
+}
+.cat-bucket {
+  background: var(--surface-2);
+  border: 2px dashed var(--border-strong);
+  border-radius: var(--radius);
+  padding: 12px;
+  min-height: 126px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+.cat-bucket.active-bucket {
+  border-style: solid;
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+.cat-bucket-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+.cat-count {
+  font-size: 0.74rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+.cat-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.placed-chip {
+  min-height: 32px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: var(--surface);
+  border: 1.5px solid var(--primary);
+  color: var(--text);
+}
+.placed-chip.correct { border-color: var(--emerald); background: var(--emerald-soft); color: var(--emerald); }
+.placed-chip.wrong { border-color: var(--red); background: var(--red-soft); color: var(--red); }
+
+/* Typed Text Inputs (Ex 6, Ex 7, Ex 8) */
+.blank-input {
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  min-height: 36px;
+  width: 145px;
+  max-width: 100%;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  margin: 0 3px;
+}
+.blank-input.correct { border-color: var(--emerald); background: var(--emerald-soft); }
+.blank-input.wrong { border-color: var(--red); background: var(--red-soft); }
+.blank-input:disabled { opacity: 0.85; cursor: not-allowed; }
+.verb-cue { color: var(--primary); font-weight: 700; font-size: 0.9rem; }
+
+/* Ex 7 Error Correction Tokens */
+.token-sentence {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+  margin-top: 4px;
+}
+.word-token {
+  min-height: 32px;
+  padding: 3px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.93rem;
+  font-weight: 500;
+}
+.word-token:hover { border-color: var(--primary); background: var(--primary-soft); }
+.word-token.selected {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+  font-weight: 700;
+}
+[data-theme="dark"] .word-token.selected { color: #0f172a; }
+.word-token.tok-correct {
+  background: var(--emerald);
+  color: #ffffff;
+  border-color: var(--emerald);
+}
+.word-token.tok-found-wrong {
+  background: var(--amber);
+  color: #0f172a;
+  border-color: var(--amber);
+}
+.word-token.tok-not-error {
+  background: var(--amber-soft);
+  border-color: var(--amber);
+  color: var(--text);
+}
+.word-token.tok-missed {
+  border: 2px dashed var(--red);
+  color: var(--red);
+}
+.ex7-edits {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ex7-edit-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.88rem;
+}
+.found-counter {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+/* Ex 9 Word Order Tiles */
+.order-strip {
+  min-height: 46px;
+  background: var(--surface);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.order-strip.is-correct { border-color: var(--emerald); background: var(--emerald-soft); }
+.order-strip.is-wrong { border-color: var(--red); background: var(--red-soft); }
+.tile-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.word-tile {
+  min-height: 34px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: var(--surface);
+  border: 1.5px solid var(--border-strong);
+}
+.word-tile.placed {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.q-mark-fixed { font-weight: 800; font-size: 1.08rem; color: var(--primary); margin-left: 2px; }
+
+/* Exercise Action Footer */
+.ex-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  align-items: center;
+  justify-content: space-between;
+}
+.ex-actions-left, .ex-actions-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Focus Nav */
+.focus-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+/* Results Screen */
+.results-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 24px 20px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.score-ring {
+  width: 124px;
+  height: 124px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: conic-gradient(#38bdf8 var(--pct, 0%), rgba(255,255,255,0.18) 0);
+  padding: 10px;
+}
+.score-ring-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #0f172a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.1;
+}
+.score-ring-pct { font-size: 1.65rem; font-weight: 800; color: #ffffff; }
+.score-ring-sub { font-size: 0.72rem; color: #94a3b8; }
+.hero-info { flex: 1; min-width: 220px; }
+.hero-info h2 { margin: 0 0 4px; font-size: 1.5rem; }
+.hero-tier {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.18);
+  margin-bottom: 8px;
+}
+.hero-meta { font-size: 0.88rem; color: #e2e8f0; }
+
+.breakdown-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+@media (max-width: 640px) {
+  .breakdown-grid { grid-template-columns: 1fr; }
+}
+.bd-row {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+.bd-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.86rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+.bd-bar {
+  height: 7px;
+  background: var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+.bd-fill { height: 100%; border-radius: 999px; }
+.bd-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.results-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 6px;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15,23,42,0.62);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.modal-card {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  max-width: 660px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 20px;
+  box-shadow: var(--shadow-lg);
+}
+.modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+.modal-head h3 { margin: 0; font-size: 1.15rem; }
+
+/* Study Tips Tabs */
+.tab-row {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+.tab-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+[data-theme="dark"] .tab-btn.active { color: #0f172a; }
+.tip-item {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+.tip-item h4 { margin: 0 0 4px; font-size: 0.96rem; color: var(--primary); }
+.tip-item p { margin: 0; font-size: 0.88rem; }
+
+/* Flashcards */
+.flashcard-stage { perspective: 1000px; margin: 12px 0; }
+.flashcard {
+  position: relative;
+  width: 100%;
+  min-height: 195px;
+  transform-style: preserve-3d;
+  transition: transform 0.45s ease;
+  cursor: pointer;
+}
+.flashcard.flipped { transform: rotateY(180deg); }
+.fc-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border: 2px solid var(--primary);
+  border-radius: var(--radius-lg);
+  background: var(--surface-2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+.fc-back {
+  transform: rotateY(180deg);
+  background: var(--primary-soft);
+}
+.fc-cat {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+.fc-word { font-size: 1.55rem; font-weight: 800; margin-bottom: 6px; }
+.fc-sub { font-size: 0.92rem; color: var(--muted); }
+.fc-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* PNG Preview */
+.png-preview-img {
+  width: 100%;
+  max-width: 420px;
+  display: block;
+  margin: 0 auto 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0f172a;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-lg);
+  z-index: 200;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(-4px); }
+
+/* Persistent Footer */
+.site-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 16px 14px;
+  margin-top: auto;
+}
+.footer-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.tg-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--telegram);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+.tg-pill:hover { background: var(--telegram-hover); }
+
+.hidden { display: none !important; }
+
+/* Print / Save PDF */
+@media print {
+  body { background: #ffffff !important; color: #0f172a !important; }
+  .site-header, .inapp-banner, .audio-bar, .stepper-wrap, .focus-nav,
+  .results-actions, .modal-backdrop, .speak-btn, .toast, .no-print,
+  .welcome-card { display: none !important; }
+  .card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+  .site-footer { border-top: 2px solid #0f172a !important; background: #ffffff !important; }
+  .tg-pill { background: #229ED9 !important; color: #ffffff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .results-hero { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+
+<!-- Subtle In-App Browser Tip Banner -->
+<div id="inAppBanner" class="inapp-banner hidden" role="status">
+  <span>💡 Open in Chrome or Safari for the best UK voice playback.</span>
+  <button type="button" id="dismissInAppBtn">Dismiss</button>
+</div>
+
+<!-- Sticky Top Header -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-top">
+      <div class="brand-block">
+        <span class="course-badge">Mindset for IELTS – Unit 2</span>
+        <h1 class="site-title">Grammar &amp; Vocabulary</h1>
+      </div>
+      <div class="header-controls">
+        <button type="button" id="studentNameBtn" class="name-badge" title="Edit student name">👤 Add Name</button>
+        <button type="button" id="viewModeBtn" class="btn-sm" title="Switch Focus or Full-Page View">Full-Page</button>
+        <button type="button" id="tipsBtn" class="btn-sm">Study Tips</button>
+        <button type="button" id="audioToggleBtn" class="btn-sm" title="UK Audio Settings">🔊 UK</button>
+        <button type="button" id="themeBtn" class="btn-sm btn-icon" aria-label="Toggle dark mode" title="Light / Dark mode">🌙</button>
+      </div>
+    </div>
+    <div class="progress-row">
+      <span id="progressLabel">Exercise 1 of 10</span>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <span id="pointsLabel">0 / 107 pts</span>
+    </div>
+  </div>
+  <!-- Collapsible UK Audio Settings Bar -->
+  <div id="audioBar" class="audio-bar hidden">
+    <div class="audio-bar-inner">
+      <label for="voiceSelect"><strong>UK Voice:</strong></label>
+      <select id="voiceSelect" aria-label="Select UK English voice"></select>
+      <span id="voiceBadge" class="voice-badge">UK Voice</span>
+      <div class="speed-group" role="group" aria-label="Playback speed">
+        <button type="button" class="speed-btn" data-speed="0.8">0.8x</button>
+        <button type="button" class="speed-btn active" data-speed="1">1.0x</button>
+        <button type="button" class="speed-btn" data-speed="1.15">1.15x</button>
+      </div>
+      <button type="button" id="stopAudioBtn" class="btn-sm">⏹ Stop</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- Welcome Card -->
+  <section id="welcomeCard" class="card welcome-card no-print">
+    <h2>Welcome to Unit 2 Guided Practice 👋</h2>
+    <p>Complete all 10 grammar &amp; vocabulary exercises (107 points). Progress auto-saves on your device, and you can download a PNG Score Receipt or share directly to Telegram when you finish.</p>
+    <div class="welcome-form">
+      <input type="text" id="welcomeNameInput" placeholder="Enter your full name (for your score receipt)" maxlength="60" autocomplete="name">
+      <button type="button" id="welcomeSaveBtn" class="btn-primary">Save &amp; Start</button>
+      <button type="button" id="welcomeDismissBtn">Collapse</button>
+    </div>
+  </section>
+
+  <!-- Stepper Bar -->
+  <nav id="stepperBar" class="stepper-wrap no-print" aria-label="Exercise navigation"></nav>
+
+  <!-- Dynamic Exercises Container -->
+  <div id="exercisesRoot"></div>
+
+  <!-- Results Screen -->
+  <section id="resultsRoot" class="hidden"></section>
+</main>
+
+<!-- Persistent Branded Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Made with ♥️ by Teacher Hassani-Nejad</span>
+    <a class="tg-pill" href="https://t.me/MohammadJavadH" target="_blank" rel="noopener">@MohammadJavadH</a>
+  </div>
+</footer>
+
+<!-- Name Edit Modal -->
+<div id="nameModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="nameModalTitle">
+  <div class="modal-card" style="max-width:440px;">
+    <div class="modal-head">
+      <h3 id="nameModalTitle">Student Name</h3>
+      <button type="button" class="btn-sm" data-close-modal="nameModal">✕</button>
+    </div>
+    <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">This name appears on your Score Summary, printable PDF report, and PNG Score Receipt.</p>
+    <input type="text" id="modalNameInput" placeholder="Enter your full name" maxlength="60" style="width:100%;min-height:42px;padding:8px 12px;border:1px solid var(--border-strong);border-radius:8px;background:var(--surface);color:var(--text);font-size:0.96rem;margin-bottom:12px;">
+    <div style="display:flex;justify-content:flex-end;gap:8px;">
+      <button type="button" data-close-modal="nameModal">Cancel</button>
+      <button type="button" id="modalNameSaveBtn" class="btn-primary">Save Name</button>
+    </div>
+  </div>
+</div>
+
+<!-- Study Tips & Flashcards Modal -->
+<div id="tipsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="tipsModalTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="tipsModalTitle">Study Tips &amp; Flashcards</h3>
+      <button type="button" class="btn-sm" data-close-modal="tipsModal">✕</button>
+    </div>
+    <div class="tab-row">
+      <button type="button" class="tab-btn active" data-tab="tips">Tips to Improve</button>
+      <button type="button" class="tab-btn" data-tab="cards">Unit 2 Flashcards</button>
+    </div>
+    <div id="tabTipsContent"></div>
+    <div id="tabCardsContent" class="hidden"></div>
+  </div>
+</div>
+
+<!-- PNG Score Receipt Preview Modal -->
+<div id="pngModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pngModalTitle">
+  <div class="modal-card" style="max-width:520px;text-align:center;">
+    <div class="modal-head">
+      <h3 id="pngModalTitle">PNG Score Receipt</h3>
+      <button type="button" class="btn-sm" data-close-modal="pngModal">✕</button>
+    </div>
+    <img id="pngPreviewImg" class="png-preview-img" alt="Mindset Unit 2 Score Receipt Preview">
+    <p style="font-size:0.86rem;color:var(--muted);margin:0 0 12px;">Your receipt has been downloaded. You can also save it again below or attach it in Telegram.</p>
+    <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;">
+      <a id="pngDownloadLink" class="btn btn-primary" download="mindset-unit2-score.png">⬇ Download PNG Again</a>
+      <button type="button" class="btn-telegram" id="pngShareTgBtn">✈ Share to Telegram</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast Notification -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function() {
+  'use strict';
+
+  /* ==========================================================================
+     CONSTANTS & DATASET (107 POINTS TOTAL)
+     ========================================================================== */
+  const STORAGE_KEY = 'mindset_u2_gv_v1';
+  const TOTAL_POINTS = 107;
+  const SIGNATURE_TEXT = 'Made with ♥️ by Teacher Hassani-Nejad';
+  const TELEGRAM_HANDLE = '@MohammadJavadH';
+  const TELEGRAM_URL = 'https://t.me/MohammadJavadH';
+
+  const EX_META = [
+    { id: 1, title: 'Adjectives for Parts of Town', pts: 8, short: 'Ex 1' },
+    { id: 2, title: 'Locations & Prepositional Phrases', pts: 8, short: 'Ex 2' },
+    { id: 3, title: 'Moving & Housing Verbs', pts: 10, short: 'Ex 3' },
+    { id: 4, title: 'Categorising Places in a Town', pts: 12, short: 'Ex 4' },
+    { id: 5, title: 'Rural & Urban Definitions', pts: 8, short: 'Ex 5' },
+    { id: 6, title: 'Past Simple Regular Verbs', pts: 10, short: 'Ex 6' },
+    { id: 7, title: 'Error Correction: Irregular Verbs', pts: 30, short: 'Ex 7' },
+    { id: 8, title: 'Past Simple Negative Forms', pts: 6, short: 'Ex 8' },
+    { id: 9, title: 'Word Order: Past Simple Questions', pts: 8, short: 'Ex 9' },
+    { id: 10, title: 'Match Questions & Answers', pts: 7, short: 'Ex 10' }
+  ];
+
+  const EX1_BANK = ['crowded', 'fashionable', 'historic', 'leafy', 'modern', 'noisy', 'quiet', 'remote'];
+  const EX1_ITEMS = [
+    { pre: 'A', post: 'part of town is full of people.', ans: 'crowded', cue: '“full of people” → crowded' },
+    { pre: 'A', post: 'village is a long way from any towns or cities.', ans: 'remote', cue: '“long way from any towns or cities” → remote' },
+    { pre: 'A', post: 'part of town is pleasant and has a lot of trees.', ans: 'leafy', cue: '“pleasant and has a lot of trees” → leafy' },
+    { pre: 'A', post: 'part of town is popular.', ans: 'fashionable', cue: '“popular” → fashionable' },
+    { pre: 'A', post: 'part of town doesn’t have many people or cars.', ans: 'quiet', cue: '“doesn’t have many people or cars” → quiet' },
+    { pre: 'A', post: 'street is very loud, so it might be difficult to sleep if you live there.', ans: 'noisy', cue: '“very loud” → noisy' },
+    { pre: 'A', post: 'part of town is very new.', ans: 'modern', cue: '“very new” → modern' },
+    { pre: 'A', post: 'area of town is old and has important buildings in it.', ans: 'historic', cue: '“old and has important buildings” → historic' }
+  ];
+
+  const EX2_BANK = ['a village', 'the city centre', 'the coast', 'the countryside', 'the outskirts of', 'the seaside', 'the south of', 'the suburbs'];
+  const EX2_ITEMS = [
+    { pre: 'I come from a tourist town by', post: '. Every summer the beach is full of visitors.', ans: 'the seaside', cue: '“by” + beach/holiday town → by the seaside' },
+    { pre: 'My house is in', post: ', so it’s part of the city but away from the city centre. Many of the people who work in the city live here.', ans: 'the suburbs', cue: '“in” + residential area outside the centre → the suburbs' },
+    { pre: 'We live on', post: 'the city – it takes just five minutes to walk from our house to the countryside.', ans: 'the outskirts of', cue: 'Collocation: “on the outskirts of the city”' },
+    { pre: 'I’d love to live in', post: ', away from all the noise and traffic of the city.', ans: 'the countryside', cue: 'Away from the city noise → in the countryside' },
+    { pre: 'Our house is in', post: 'in the mountains. There are only about 30 houses and two shops.', ans: 'a village', cue: 'Only about 30 houses → a village' },
+    { pre: 'The city where I was born is on', post: '. There are always a lot of ships from around the world in the port.', ans: 'the coast', cue: '“on” + geography/port/ships → on the coast' },
+    { pre: 'I live in', post: ', which is great. It means that I can walk to restaurants, cinemas and museums. But it does get very noisy here sometimes.', ans: 'the city centre', cue: 'Walk to restaurants, cinemas and museums → the city centre' },
+    { pre: 'My town is in', post: 'my country, not far from the mountains.', ans: 'the south of', cue: 'Collocation: “in the south of my country”' }
+  ];
+
+  const EX3_CHOICES = [
+    { opts: ['left', 'moved', 'lived'], ans: 'left', tip: 'Collocation: “leave home” means stop living with your parents.' },
+    { opts: ['rented', 'bought', 'borrowed'], ans: 'rented', tip: '“rent” = pay money every month to live in someone else’s property.' },
+    { opts: ['paid', 'lent', 'shared'], ans: 'shared', tip: '“share a flat with someone” = live in the same flat together.' },
+    { opts: ['alone', 'out', 'in'], ans: 'out', tip: '“move out” = leave the flat/house you are living in.' },
+    { opts: ['caught', 'stayed', 'gave'], ans: 'stayed', tip: '“stay with friends” = sleep at their place for a short time.' },
+    { opts: ['in', 'on', 'across'], ans: 'in', tip: '“move in with someone” = start living in their home.' },
+    { opts: ['help', 'owned', 'owed'], ans: 'owned', tip: '“own” = it belongs to you (“owe” means you have a debt).' },
+    { opts: ['left', 'moved', 'chose'], ans: 'moved', tip: 'Collocation: “move house” = go to live in a different home.' },
+    { opts: ['about', 'back', 'between'], ans: 'back', tip: '“move back in with” = return to live with your parents.' },
+    { opts: ['buy', 'become', 'earn'], ans: 'buy', tip: 'Saving money to “buy a flat” = become the owner.' }
+  ];
+
+  const EX4_CATS = [
+    { key: 'live', label: 'Places to live', words: ['tower block', 'residential area', 'housing estate'] },
+    { key: 'buy', label: 'Places to buy things', words: ['shopping centre', 'retail park', 'department store'] },
+    { key: 'fun', label: 'Places to relax and have fun', words: ['leisure centre', 'cinema', 'theatre'] },
+    { key: 'learn', label: 'Places to learn about your city’s past', words: ['library', 'museum', 'historic castle'] }
+  ];
+  const EX4_WORDS = [
+    'leisure centre', 'library', 'tower block', 'shopping centre',
+    'retail park', 'cinema', 'museum', 'historic castle',
+    'theatre', 'department store', 'residential area', 'housing estate'
+  ];
+  const EX4_DEFS = {
+    'tower block': 'A tall building with many flats (place to live).',
+    'residential area': 'A part of town mainly for houses and flats (place to live).',
+    'housing estate': 'A planned group of houses built together (place to live).',
+    'shopping centre': 'A large building with many shops (place to buy things).',
+    'retail park': 'A group of large out-of-town shops (place to buy things).',
+    'department store': 'One large shop selling many types of goods (place to buy things).',
+    'leisure centre': 'A sports, swimming, and gym complex (place to relax and have fun).',
+    'cinema': 'A place to watch films (place to relax and have fun).',
+    'theatre': 'A place to watch live plays (place to relax and have fun).',
+    'library': 'A place with books and local archives (learn about the past).',
+    'museum': 'A place displaying historical objects (learn about the past).',
+    'historic castle': 'An old fortified building (learn about the past).'
+  };
+
+  const EX5_ITEMS = [
+    { pre: 'A cottage is', opts: ['a modern house in a city', 'a small house, usually in the countryside'], post: '.', ans: 'a small house, usually in the countryside', tip: 'A cottage is a small, traditional house in the countryside.' },
+    { pre: 'A neighbourhood is a part of a town or city where people', opts: ['live', 'work'], post: '.', ans: 'live', tip: 'Neighbourhood = residential community where people live.' },
+    { pre: 'A stream is a', opts: ['very small river', 'wide river'], post: '.', ans: 'very small river', tip: 'Size pair: river > stream.' },
+    { pre: 'A pond is an extremely small', opts: ['forest', 'lake'], post: '.', ans: 'lake', tip: 'Size pair: lake > pond.' },
+    { pre: 'A path is a narrow road for', opts: ['cars to drive along', 'people to walk along'], post: '.', ans: 'people to walk along', tip: 'Paths are narrow tracks for walking.' },
+    { pre: 'A town is', opts: ['bigger than a city', 'bigger than a village'], post: ', but not as big as a city.', ans: 'bigger than a village', tip: 'Size order: city > town > village.' },
+    { pre: 'A hill is', opts: ['higher', 'lower'], post: 'than a mountain and easier to climb.', ans: 'lower', tip: 'Size pair: mountain > hill.' },
+    { pre: 'A wood is a', opts: ['group of trees', 'large lake'], post: '.', ans: 'group of trees', tip: 'Size pair: forest > wood.' }
+  ];
+
+  const EX6_ITEMS = [
+    { pre: 'It was a beautiful evening, so we', verb: 'walk', post: 'along the beach.', ans: 'walked' },
+    { pre: 'I was born in Spain, but my parents', verb: 'move', post: 'to Switzerland when I was a baby.', ans: 'moved' },
+    { pre: 'Last week, we', verb: 'visit', post: 'the History Museum. It was really interesting.', ans: 'visited' },
+    { pre: 'We', verb: 'plan', post: 'to spend our holiday in the countryside, but we spent almost all the time on the beach.', ans: 'planned' },
+    { pre: 'There isn’t a university in my town, so I', verb: 'study', post: 'in a big city.', ans: 'studied' },
+    { pre: 'I', verb: 'enjoy', post: 'my trip to London, but there were a lot of tourists everywhere.', ans: 'enjoyed' },
+    { pre: 'When we lived in the city centre, we went to the theatre every week, but we', verb: 'stop', post: 'going after we moved to the suburbs.', ans: 'stopped' },
+    { pre: 'I', verb: 'try', post: 'to contact you, but we were in a very remote house and our phones didn’t work.', ans: 'tried' },
+    { pre: 'We', verb: 'stay', post: 'in a lovely guest house by the seaside – it was smaller than a hotel, but it had everything we needed.', ans: 'stayed' },
+    { pre: 'We moved to the countryside when I was a teenager. My parents loved it, but I', verb: 'prefer', post: 'living in the city.', ans: 'preferred' }
+  ];
+
+  const EX6_DIAG = {
+    'visitted': 'Stress is on the FIRST syllable (VIS-it), so do not double the “t”.',
+    'planed': 'One-syllable C-V-C verb (plan): double the “n” → planned.',
+    'stoped': 'One-syllable C-V-C verb (stop): double the “p” → stopped.',
+    'studyed': 'Consonant + “y”: change “y” to “i” and add “-ed” → studied.',
+    'tryed': 'Consonant + “y”: change “y” to “i” and add “-ed” → tried.',
+    'enjoied': 'Vowel + “y”: keep the “y” and add “-ed” → enjoyed.',
+    'staied': 'Vowel + “y”: keep the “y” and add “-ed” → stayed.',
+    'prefered': 'Stress is on the FINAL syllable (pre-FER): double the “r” → preferred.',
+    'moveed': 'Ends in “e”: just add “-d” → moved.'
+  };
+
+  const EX7_ITEMS = [
+    { text: 'My parents buy their house 20 years ago.', count: 1, errors: { 2: 'bought' } },
+    { text: 'It is quite expensive, but the bank lends them half the money so they can afford to buy it.', count: 3, errors: { 1: 'was', 7: 'lent', 14: 'could' } },
+    { text: 'It is a small house, but it feels OK when my brother and I are children.', count: 3, errors: { 1: 'was', 6: 'felt', 13: 'were' } },
+    { text: 'But as we grow older, the house becomes too small.', count: 2, errors: { 3: 'grew', 7: 'became' } },
+    { text: 'After about ten years, my parents build a new room at the back of the house.', count: 1, errors: { 6: 'built' } },
+    { text: 'But then my brother leaves home and the house is too big again!', count: 2, errors: { 4: 'left', 9: 'was' } },
+    { text: 'House prices then rise very quickly.', count: 1, errors: { 3: 'rose' } },
+    { text: 'So when my parents sell their house last year, they make a lot of money.', count: 2, errors: { 4: 'sold', 10: 'made' } }
+  ];
+
+  const EX8_ITEMS = [
+    { pre: 'We', verb: 'can', post: 'find their house for hours. It was in the middle of nowhere.', ans: 'couldn’t', locked: true },
+    { pre: 'I', verb: 'like', post: 'living in the city centre – it was too crowded.', ans: 'didn’t like', uncontracted: ['did not like'] },
+    { pre: 'Our old flat', verb: 'have', post: 'a balcony, but our new flat’s got one.', ans: 'didn’t have', uncontracted: ['did not have'] },
+    { pre: 'There', verb: 'be', post: 'many other children in the part of town where I grew up.', ans: 'weren’t', uncontracted: ['were not'] },
+    { pre: 'I', verb: 'see', post: 'my grandparents often when I was young because they lived a long way away.', ans: 'didn’t see', uncontracted: ['did not see'] },
+    { pre: 'We', verb: 'need', post: 'a car when we lived in the city, but now we’re in the suburbs, we have two!', ans: 'didn’t need', uncontracted: ['did not need'] },
+    { pre: 'It', verb: 'be', post: 'a very fashionable neighbourhood, but I liked living there.', ans: 'wasn’t', uncontracted: ['was not'] }
+  ];
+
+  const EX9_ITEMS = [
+    { tiles: ['were', 'a', 'child', 'did', 'you', 'you', 'where', 'young', 'live', 'when'], ans: ['where did you live when you were a young child'] },
+    { tiles: ['what', 'your', 'was', 'like', 'house'], ans: ['what was your house like'] },
+    { tiles: ['living', 'enjoy', 'you', 'did', 'there'], ans: ['did you enjoy living there'] },
+    { tiles: ['you', 'didn’t', 'it', 'what', 'about', 'like'], ans: ['what didn’t you like about it'] },
+    { tiles: ['could', 'from', 'your', 'you', 'walk', 'house', 'to', 'school'], ans: ['could you walk from your house to school', 'could you walk to school from your house'] },
+    { tiles: ['to', 'up', 'place', 'grow', 'it', 'was', 'a', 'good'], ans: ['was it a good place to grow up'] },
+    { tiles: ['home', 'you', 'how', 'you', 'old', 'left', 'were', 'when'], ans: ['how old were you when you left home'] },
+    { tiles: ['you', 'why', 'did', 'leave', 'home'], ans: ['why did you leave home'] }
+  ];
+
+  const EX10_BANK = [
+    'I left home because I went to study at university.',
+    'I lived in a small mountain village.',
+    'I was 18.',
+    'No, I couldn’t. It was too far away.',
+    'There weren’t many other children, so sometimes I felt quite lonely.',
+    'Yes, I did. It was a lovely place to live.',
+    'Yes, it was. It was very safe.'
+  ];
+  const EX10_ITEMS = [
+    { q: 'Where did you live when you were a child?', ans: 'I lived in a small mountain village.' },
+    { q: 'Did you enjoy living there?', ans: 'Yes, I did. It was a lovely place to live.' },
+    { q: 'What didn’t you like about it?', ans: 'There weren’t many other children, so sometimes I felt quite lonely.' },
+    { q: 'Could you walk to school from your house?', ans: 'No, I couldn’t. It was too far away.' },
+    { q: 'Was it a good place to grow up?', ans: 'Yes, it was. It was very safe.' },
+    { q: 'How old were you when you left home?', ans: 'I was 18.' },
+    { q: 'Why did you leave home?', ans: 'I left home because I went to study at university.' }
+  ];
+
+  const FLASHCARDS = [
+    { cat: 'Vocabulary', front: 'crowded', back: 'Full of people (often busy and uncomfortable).' },
+    { cat: 'Vocabulary', front: 'remote', back: 'A long way from any towns or cities.' },
+    { cat: 'Vocabulary', front: 'leafy', back: 'Pleasant and having a lot of trees.' },
+    { cat: 'Vocabulary', front: 'fashionable', back: 'Popular and stylish.' },
+    { cat: 'Vocabulary', front: 'historic', back: 'Old and having important buildings.' },
+    { cat: 'Vocabulary', front: 'the suburbs', back: 'Residential area of a city away from the centre.' },
+    { cat: 'Vocabulary', front: 'the outskirts of', back: 'The outer edge of a city (near the countryside).' },
+    { cat: 'Vocabulary', front: 'by the seaside', back: 'Next to the beach / holiday coast.' },
+    { cat: 'Vocabulary', front: 'on the coast', back: 'Where the land meets the sea (ports, ships).' },
+    { cat: 'Vocabulary', front: 'tower block', back: 'A tall building with many flats.' },
+    { cat: 'Vocabulary', front: 'retail park', back: 'A group of large out-of-town shops.' },
+    { cat: 'Vocabulary', front: 'leisure centre', back: 'A building for sports, gym, and swimming.' },
+    { cat: 'Vocabulary', front: 'cottage', back: 'A small, traditional house in the countryside.' },
+    { cat: 'Vocabulary', front: 'stream / pond / wood', back: 'Small river / small lake / group of trees.' },
+    { cat: 'Irregular Verbs', front: 'buy', back: 'bought (past simple)' },
+    { cat: 'Irregular Verbs', front: 'lend', back: 'lent (past simple)' },
+    { cat: 'Irregular Verbs', front: 'feel', back: 'felt (past simple)' },
+    { cat: 'Irregular Verbs', front: 'grow / become', back: 'grew / became (past simple)' },
+    { cat: 'Irregular Verbs', front: 'build', back: 'built (past simple)' },
+    { cat: 'Irregular Verbs', front: 'leave', back: 'left (past simple)' },
+    { cat: 'Irregular Verbs', front: 'rise', back: 'rose (past simple)' },
+    { cat: 'Irregular Verbs', front: 'sell / make', back: 'sold / made (past simple)' }
+  ];
+
+  /* ==========================================================================
+     STATE MANAGEMENT & LOCAL STORAGE
+     ========================================================================== */
+  function defaultState() {
+    return {
+      studentName: '',
+      welcomeCollapsed: false,
+      theme: 'light',
+      viewMode: 'focus', // 'focus' | 'full'
+      activeEx: 1,       // 1..10 or 'results'
+      hintsUsed: 0,
+      hintsShown: {},
+      elapsedSec: 0,
+      voiceURI: '',
+      voiceRate: 1,
+      checked: {},       // { 1: true, ... }
+      answers: {
+        ex1: Array(8).fill(''),
+        ex2: Array(8).fill(''),
+        ex3: Array(10).fill(''),
+        ex4: {}, // word -> 'live'|'buy'|'fun'|'learn'
+        ex5: Array(8).fill(''),
+        ex6: Array(10).fill(''),
+        ex7: EX7_ITEMS.map(() => ({})), // tokenIndex -> typed string
+        ex8: ['couldn’t', '', '', '', '', '', ''],
+        ex9: EX9_ITEMS.map(() => []),   // array of tile indices
+        ex10: Array(7).fill('')
+      }
+    };
+  }
+
+  let state = loadState();
+  // Ephemeral UI selection state
+  let sel = {
+    ex1Chip: null, ex1Slot: null,
+    ex2Chip: null, ex2Slot: null,
+    ex4Word: null, ex4Bucket: null,
+    ex10Chip: null, ex10Slot: null
+  };
+  let fcFilter = 'All';
+  let fcDeck = FLASHCARDS.slice();
+  let fcIdx = 0;
+  let fcFlipped = false;
+  let lastPngBlob = null;
+  let lastPngDataUrl = '';
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultState();
+      const parsed = JSON.parse(raw);
+      const base = defaultState();
+      return Object.assign({}, base, parsed, {
+        answers: Object.assign({}, base.answers, parsed.answers || {}),
+        checked: Object.assign({}, parsed.checked || {}),
+        hintsShown: Object.assign({}, parsed.hintsShown || {})
+      });
+    } catch (e) {
+      return defaultState();
+    }
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {
+      // Ignore storage quota errors safely
+    }
+  }
+
+  /* ==========================================================================
+     UTILITIES
+     ========================================================================== */
+  function escHtml(str) {
+    return String(str).replace(/[&<>"']/g, s => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[s]));
+  }
+  function normText(s) {
+    return String(s || '')
+      .replace(/[’‘`]/g, "'")
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
+  }
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => el.classList.remove('show'), 2600);
+  }
+  function formatTime(sec) {
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return m > 0 ? `${m}m ${s}s` : `${s}s`;
+  }
+  function sanitizeFilename(name) {
+    return (name || 'student').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'student';
+  }
+  function tokenizeEx7(text) {
+    // Splits into { word, trail } preserving trailing punctuation
+    return text.split(' ').map(tok => {
+      const m = tok.match(/^([A-Za-z]+)([^A-Za-z]*)$/);
+      return m ? { word: m[1], trail: m[2] } : { word: tok, trail: '' };
+    });
+  }
+
+  /* Active elapsed timer (pauses when tab is hidden) */
+  setInterval(() => {
+    if (!document.hidden) {
+      state.elapsedSec = (state.elapsedSec || 0) + 1;
+      if (state.elapsedSec % 10 === 0) saveState();
+    }
+  }, 1000);
+
+  /* ==========================================================================
+     IN-APP BROWSER DETECTION
+     ========================================================================== */
+  (function checkInAppBrowser() {
+    const ua = navigator.userAgent || '';
+    if (/Telegram|WhatsApp|Instagram|FBAN|FBAV|wv\)|WebView/i.test(ua)) {
+      document.getElementById('inAppBanner').classList.remove('hidden');
+    }
+    document.getElementById('dismissInAppBtn').addEventListener('click', () => {
+      document.getElementById('inAppBanner').classList.add('hidden');
+    });
+  })();
+
+  /* ==========================================================================
+     OPTIONAL UK READ ALOUD ENGINE (en-GB Web Speech API)
+     ========================================================================== */
+  let availableVoices = [];
+  let activeSpeakBtn = null;
+
+  function pickTier(v) {
+    const name = v.name || '';
+    const lang = (v.lang || '').toLowerCase();
+    if (lang.includes('en-gb') && /(Sonia|Libby|Ryan|Thomas)/i.test(name)) {
+      return { tier: 1, badge: 'Natural UK' };
+    }
+    if (lang.includes('en-gb') && /(Daniel|Martha|Serena|Kate)/i.test(name)) {
+      return { tier: 2, badge: 'UK Voice' };
+    }
+    if (lang.includes('en-gb') && /Google UK English/i.test(name)) {
+      return { tier: 3, badge: 'UK Voice' };
+    }
+    if (lang.includes('en-gb')) {
+      return { tier: 4, badge: 'UK Voice' };
+    }
+    if (lang.startsWith('en')) {
+      return { tier: 5, badge: 'English' };
+    }
+    return null;
+  }
+
+  function populateVoices() {
+    if (!('speechSynthesis' in window)) return;
+    const raw = window.speechSynthesis.getVoices() || [];
+    const ranked = raw
+      .map(v => ({ voice: v, info: pickTier(v) }))
+      .filter(x => x.info !== null)
+      .sort((a, b) => a.info.tier - b.info.tier);
+    availableVoices = ranked;
+    const select = document.getElementById('voiceSelect');
+    const badge = document.getElementById('voiceBadge');
+    select.innerHTML = '';
+    if (!ranked.length) {
+      const opt = document.createElement('option');
+      opt.value = '';
+      opt.textContent = 'Default device voice';
+      select.appendChild(opt);
+      badge.textContent = 'English';
+      return;
+    }
+    ranked.forEach(item => {
+      const opt = document.createElement('option');
+      opt.value = item.voice.voiceURI;
+      opt.textContent = `${item.voice.name} (${item.voice.lang})`;
+      select.appendChild(opt);
+    });
+    const saved = ranked.find(x => x.voice.voiceURI === state.voiceURI);
+    const chosen = saved || ranked[0];
+    select.value = chosen.voice.voiceURI;
+    badge.textContent = chosen.info.badge;
+  }
+
+  if ('speechSynthesis' in window) {
+    populateVoices();
+    window.speechSynthesis.onvoiceschanged = populateVoices;
+    setTimeout(populateVoices, 350);
+    setTimeout(populateVoices, 1000);
+  }
+
+  function speakText(text, btnEl) {
+    if (!('speechSynthesis' in window)) {
+      showToast('Speech playback is not supported on this browser.');
+      return;
+    }
+    try {
+      window.speechSynthesis.cancel();
+      if (activeSpeakBtn) activeSpeakBtn.classList.remove('speaking');
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-GB';
+      utter.rate = state.voiceRate || 1;
+      const chosen = availableVoices.find(x => x.voice.voiceURI === document.getElementById('voiceSelect').value);
+      if (chosen) utter.voice = chosen.voice;
+      if (btnEl) {
+        activeSpeakBtn = btnEl;
+        btnEl.classList.add('speaking');
+        utter.onend = () => { if (btnEl) btnEl.classList.remove('speaking'); };
+        utter.onerror = () => { if (btnEl) btnEl.classList.remove('speaking'); };
+      }
+      window.speechSynthesis.speak(utter);
+    } catch (e) {
+      showToast('Could not play audio on this device.');
+    }
+  }
+
+  function makeSpeakBtn(text, label) {
+    const cls = label ? 'btn btn-sm speak-btn' : 'speak-btn';
+    return `<button type="button" class="${cls}" data-speak="${escHtml(text)}" aria-label="Listen in UK English" title="Listen in UK English">🔊${label ? ' ' + escHtml(label) : ''}</button>`;
+  }
+
+  /* ==========================================================================
+     SCORING ENGINE
+     ========================================================================== */
+  function scoreEx(exId) {
+    const a = state.answers;
+    if (exId === 1) {
+      let s = 0;
+      EX1_ITEMS.forEach((it, i) => { if (a.ex1[i] === it.ans) s++; });
+      return { score: s, total: 8 };
+    }
+    if (exId === 2) {
+      let s = 0;
+      EX2_ITEMS.forEach((it, i) => { if (a.ex2[i] === it.ans) s++; });
+      return { score: s, total: 8 };
+    }
+    if (exId === 3) {
+      let s = 0;
+      EX3_CHOICES.forEach((it, i) => { if (a.ex3[i] === it.ans) s++; });
+      return { score: s, total: 10 };
+    }
+    if (exId === 4) {
+      let s = 0;
+      EX4_CATS.forEach(c => c.words.forEach(w => { if (a.ex4[w] === c.key) s++; }));
+      return { score: s, total: 12 };
+    }
+    if (exId === 5) {
+      let s = 0;
+      EX5_ITEMS.forEach((it, i) => { if (a.ex5[i] === it.ans) s++; });
+      return { score: s, total: 8 };
+    }
+    if (exId === 6) {
+      let s = 0;
+      EX6_ITEMS.forEach((it, i) => { if (normText(a.ex6[i]) === normText(it.ans)) s++; });
+      return { score: s, total: 10 };
+    }
+    if (exId === 7) {
+      let s = 0;
+      EX7_ITEMS.forEach((it, i) => {
+        const picked = a.ex7[i] || {};
+        Object.keys(it.errors).forEach(tokIdx => {
+          if (Object.prototype.hasOwnProperty.call(picked, tokIdx)) {
+            s += 1; // Found the exact wrong word
+            if (normText(picked[tokIdx]) === normText(it.errors[tokIdx])) {
+              s += 1; // Corrected it accurately
+            }
+          }
+        });
+      });
+      return { score: s, total: 30 };
+    }
+    if (exId === 8) {
+      let s = 0;
+      EX8_ITEMS.forEach((it, i) => {
+        if (it.locked) return;
+        if (normText(a.ex8[i]) === normText(it.ans)) s++;
+      });
+      return { score: s, total: 6 };
+    }
+    if (exId === 9) {
+      let s = 0;
+      EX9_ITEMS.forEach((it, i) => {
+        const built = normText((a.ex9[i] || []).map(idx => it.tiles[idx]).join(' '));
+        if (it.ans.some(ok => normText(ok) === built)) s++;
+      });
+      return { score: s, total: 8 };
+    }
+    if (exId === 10) {
+      let s = 0;
+      EX10_ITEMS.forEach((it, i) => { if (a.ex10[i] === it.ans) s++; });
+      return { score: s, total: 7 };
+    }
+    return { score: 0, total: 0 };
+  }
+
+  function totalScore() {
+    let sum = 0;
+    for (let i = 1; i <= 10; i++) sum += scoreEx(i).score;
+    return sum;
+  }
+
+  function isAttempted(exId) {
+    const a = state.answers;
+    if (exId === 1) return a.ex1.some(Boolean);
+    if (exId === 2) return a.ex2.some(Boolean);
+    if (exId === 3) return a.ex3.some(Boolean);
+    if (exId === 4) return Object.keys(a.ex4).length > 0;
+    if (exId === 5) return a.ex5.some(Boolean);
+    if (exId === 6) return a.ex6.some(x => x.trim() !== '');
+    if (exId === 7) return a.ex7.some(obj => Object.keys(obj || {}).length > 0);
+    if (exId === 8) return a.ex8.slice(1).some(x => x.trim() !== '');
+    if (exId === 9) return a.ex9.some(arr => arr.length > 0);
+    if (exId === 10) return a.ex10.some(Boolean);
+    return false;
+  }
+
+  function tierInfo(pct) {
+    if (pct >= 90) return { label: 'Outstanding Mastery', msg: 'Fantastic command of Unit 2 grammar and vocabulary!' };
+    if (pct >= 75) return { label: 'Strong Progress', msg: 'Great job! Review a couple of tricky items to hit 90%+.' };
+    if (pct >= 55) return { label: 'Solid Foundation', msg: 'Good effort! Use Retry Mistakes and the Study Tips below.' };
+    return { label: 'Keep Practising', msg: 'Every mistake helps you learn. Try the Flashcards and Retry Mistakes!' };
+  }
+
+  /* ==========================================================================
+     RENDERING HEADER, STEPPER & VIEW
+     ========================================================================== */
+  function updateHeader() {
+    document.documentElement.setAttribute('data-theme', state.theme);
+    document.getElementById('themeBtn').textContent = state.theme === 'dark' ? '☀️' : '🌙';
+    document.getElementById('viewModeBtn').textContent = state.viewMode === 'focus' ? 'Full-Page' : 'Focus View';
+    document.getElementById('studentNameBtn').textContent = state.studentName ? `👤 ${state.studentName}` : '👤 Add Name';
+    document.getElementById('welcomeCard').classList.toggle('hidden', state.welcomeCollapsed);
+
+    const pts = totalScore();
+    const checkedCount = Object.keys(state.checked).filter(k => state.checked[k]).length;
+    document.getElementById('pointsLabel').textContent = `${pts} / ${TOTAL_POINTS} pts`;
+    if (state.activeEx === 'results') {
+      document.getElementById('progressLabel').textContent = 'Results Summary';
+      document.getElementById('progressFill').style.width = '100%';
+    } else {
+      document.getElementById('progressLabel').textContent = state.viewMode === 'full'
+        ? `${checkedCount} of 10 checked`
+        : `Exercise ${state.activeEx} of 10`;
+      const pct = Math.max(10, Math.round((checkedCount / 10) * 100));
+      document.getElementById('progressFill').style.width = `${state.viewMode === 'full' ? (checkedCount / 10) * 100 : pct}%`;
+    }
+
+    // Stepper bar
+    const stepper = document.getElementById('stepperBar');
+    let html = '';
+    EX_META.forEach(ex => {
+      const active = state.viewMode === 'focus' && state.activeEx === ex.id;
+      let dotCls = '';
+      if (state.checked[ex.id]) {
+        const sc = scoreEx(ex.id);
+        dotCls = (sc.score / sc.total) >= 0.8 ? 'done-good' : 'done-mid';
+      } else if (isAttempted(ex.id)) {
+        dotCls = 'in-prog';
+      }
+      html += `<button type="button" class="step-pill ${active ? 'active' : ''}" data-jump="${ex.id}">
+        <span class="step-dot ${dotCls}"></span>${ex.short}
+      </button>`;
+    });
+    const resActive = state.activeEx === 'results';
+    html += `<button type="button" class="step-pill ${resActive ? 'active' : ''}" data-jump="results">🏆 Results</button>`;
+    stepper.innerHTML = html;
+  }
+
+  function renderApp() {
+    updateHeader();
+    const exRoot = document.getElementById('exercisesRoot');
+    const resRoot = document.getElementById('resultsRoot');
+
+    if (state.activeEx === 'results') {
+      exRoot.classList.add('hidden');
+      resRoot.classList.remove('hidden');
+      renderResults(resRoot);
+      return;
+    }
+
+    resRoot.classList.add('hidden');
+    exRoot.classList.remove('hidden');
+
+    if (state.viewMode === 'full') {
+      let allHtml = '';
+      for (let i = 1; i <= 10; i++) {
+        allHtml += renderExerciseCard(i, true);
+      }
+      allHtml += `<div class="card" style="text-align:center;">
+        <h3 style="margin:0 0 8px;">Ready to see your final score?</h3>
+        <button type="button" class="btn-primary" id="fullPageFinishBtn">🏆 View Final Score &amp; Results</button>
+      </div>`;
+      exRoot.innerHTML = allHtml;
+    } else {
+      exRoot.innerHTML = renderExerciseCard(state.activeEx, false) + renderFocusNav(state.activeEx);
+    }
+  }
+
+  function renderFocusNav(exId) {
+    const prevBtn = exId > 1
+      ? `<button type="button" data-jump="${exId - 1}">← Exercise ${exId - 1}</button>`
+      : `<span></span>`;
+    const nextBtn = exId < 10
+      ? `<button type="button" class="btn-primary" data-jump="${exId + 1}">Exercise ${exId + 1} →</button>`
+      : `<button type="button" class="btn-emerald" data-jump="results">🏆 Finish &amp; View Score</button>`;
+    return `<div class="focus-nav no-print">${prevBtn}${nextBtn}</div>`;
+  }
+
+  function renderScorePill(exId) {
+    if (!state.checked[exId]) return '';
+    const { score, total } = scoreEx(exId);
+    const ratio = score / total;
+    const cls = ratio >= 0.8 ? 'good' : ratio >= 0.5 ? 'mid' : 'low';
+    return `<span class="score-pill ${cls}">${score} / ${total} pts</span>`;
+  }
+
+  /* ==========================================================================
+     EXERCISE CARD BUILDERS
+     ========================================================================== */
+  function renderExerciseCard(exId, isFull) {
+    const meta = EX_META[exId - 1];
+    const checked = !!state.checked[exId];
+    const hintOpen = !!state.hintsShown[exId];
+    let body = '';
+    let desc = '';
+    let hintText = '';
+    let postTip = '';
+
+    if (exId === 1) {
+      desc = 'Complete the sentences. Tap a word in the bank, then tap a blank slot (tap a filled blank to return it).';
+      hintText = 'Group adjectives by meaning: feelings/noise (quiet, noisy, crowded), appearance/age (modern, historic, leafy), popularity/location (fashionable, remote).';
+      postTip = '<strong>Vocab Tip:</strong> Use <em>leafy</em> for pleasant tree-lined streets, <em>historic</em> for old important buildings, and <em>remote</em> for isolated villages far from cities.';
+      body = renderEx1(checked);
+    } else if (exId === 2) {
+      desc = 'Complete the sentences using the locations and prepositional phrases below.';
+      hintText = 'Look closely at the preposition BEFORE each blank (“by”, “on”, “in”) and whether a noun follows the blank (“the city”, “my country”).';
+      postTip = '<strong>Preposition Tip:</strong> Say <em>by the seaside</em> (beach/holiday town) vs. <em>on the coast</em> (geography/port/ships), <em>on the outskirts of</em>, and <em>in the suburbs</em>.';
+      body = renderEx2(checked);
+    } else if (exId === 3) {
+      desc = 'Choose the correct verbs to complete the story.';
+      hintText = 'Pay attention to prepositions after “moved” (out / in / back in / house) and clues like “pay money every month” or “saving money”.';
+      postTip = '<strong>Verb Tip:</strong> <em>leave home</em> (parents’ house) vs. <em>move house</em> (different home); <em>rent</em> (pay monthly) vs. <em>own</em> (belongs to you) vs. <em>owe</em> (debt).';
+      body = renderEx3(checked);
+    } else if (exId === 4) {
+      desc = 'Tap a word chip, then tap the matching category bucket (3 words per category). Tap a placed chip to return it.';
+      hintText = 'Each of the 4 categories takes exactly 3 places.';
+      postTip = '<strong>Town Tip:</strong> Notice <em>retail park</em> (large out-of-town shops), <em>housing estate</em> (planned houses), and <em>leisure centre</em> (gym/pool/sports).';
+      body = renderEx4(checked);
+    } else if (exId === 5) {
+      desc = 'Choose the correct option to complete each definition.';
+      hintText = 'Think about size pairs in nature and settlements (river vs. stream, mountain vs. hill, city vs. town vs. village).';
+      postTip = '<strong>Size Order:</strong> river &gt; stream • mountain &gt; hill • forest &gt; wood • lake &gt; pond • city &gt; town &gt; village.';
+      body = renderEx5(checked);
+    } else if (exId === 6) {
+      desc = 'Complete the sentences with the past simple form of the regular verbs in brackets.';
+      hintText = 'Open the Spelling Rules box above and say each longer verb aloud to hear which syllable is stressed (VIS-it vs. pre-FER).';
+      postTip = '<strong>Spelling Tip:</strong> Only double the final consonant on a longer C-V-C verb when the <em>final</em> syllable is stressed (pre-FER → preferred; VIS-it → visited).';
+      body = renderEx6(checked);
+    } else if (exId === 7) {
+      desc = 'Correct the sentences. Change the irregular verbs from the present simple to the past simple. The number of changes you need to make is in brackets. You will get a maximum of 2 points per mistake (1 point for finding the correct part to change, 1 point for making the change correctly).';
+      hintText = 'Remember “be” (is/are) and “can” count as irregular verbs here too! Check every main verb in each clause.';
+      postTip = '<strong>Irregular Tip:</strong> Learn verbs in sound families: buy→bought, lend→lent, build→built, feel→felt, leave→left, grow→grew, become→became, rise→rose, sell→sold, make→made.';
+      body = renderEx7(checked);
+    } else if (exId === 8) {
+      desc = 'Complete the sentences with the past simple negative form of the verbs in brackets. Use contractions (e.g. wasn’t) where possible. The first one has been done for you.';
+      hintText = 'With “be”, use wasn’t (singular) or weren’t (plural/many). With other verbs, use didn’t + BASE verb (never past form!).';
+      postTip = '<strong>Negative Tip:</strong> After <em>didn’t</em>, always use the base infinitive (didn’t <em>like</em>, didn’t <em>have</em>, didn’t <em>see</em>, didn’t <em>need</em>).';
+      body = renderEx8(checked);
+    } else if (exId === 9) {
+      desc = 'Tap the word tiles in the correct order to build each question. Tap a placed tile to send it back.';
+      hintText = 'Use the Q-A-S-I pattern: (Question word) + Auxiliary (did/was/were/could) + Subject (you/it/your house) + Main verb/infinitive + rest of sentence.';
+      postTip = '<strong>Question Tip:</strong> For past simple questions with <em>did</em>, put the subject between <em>did</em> and the base verb: <em>Where did you live…?</em>';
+      body = renderEx9(checked);
+    } else if (exId === 10) {
+      desc = 'Tap an answer in the bank, then tap the matching question slot below.';
+      hintText = 'Match the auxiliary verb in Yes/No questions (Did… → Yes, I did; Could… → No, I couldn’t; Was… → Yes, it was) and WH-words (Where → place, How old → age, Why → because).';
+      postTip = '<strong>Speaking Tip:</strong> In IELTS Speaking Part 1, echo the auxiliary verb cleanly and add one short reason or detail!';
+      body = renderEx10(checked);
+    }
+
+    return `<section class="card" id="exCard-${exId}">
+      <div class="ex-header">
+        <div>
+          <div class="ex-badge-row">
+            <span class="ex-num-badge">Exercise ${exId} of 10</span>
+            <span class="pts-badge">${meta.pts} pts</span>
+            ${renderScorePill(exId)}
+          </div>
+          <h2 class="ex-title">${escHtml(meta.title)}</h2>
+          <p class="ex-desc guard-copy">${escHtml(desc)}</p>
+        </div>
+      </div>
+
+      ${hintOpen ? `<div class="hint-box guard-copy"><strong>💡 Hint:</strong> ${escHtml(hintText)}</div>` : ''}
+      ${body}
+      ${checked ? `<div class="tip-box guard-copy">${postTip}</div>` : ''}
+
+      <div class="ex-actions no-print">
+        <div class="ex-actions-left">
+          <button type="button" class="btn-primary" data-check-ex="${exId}">✓ Check Exercise</button>
+          ${checked ? `<button type="button" class="btn-amber" data-retry-ex="${exId}">↺ Retry Mistakes</button>` : ''}
+          <button type="button" data-hint-ex="${exId}">${hintOpen ? 'Hide Hint' : '💡 Hint'}</button>
+        </div>
+        <div class="ex-actions-right">
+          <button type="button" class="btn-sm" data-reset-ex="${exId}">Reset</button>
+          ${isFull ? '' : `<button type="button" class="btn-sm" data-jump="results">Results →</button>`}
+        </div>
+      </div>
+    </section>`;
+  }
+
+  function renderEx1(checked) {
+    const used = state.answers.ex1.filter(Boolean);
+    const bankHtml = EX1_BANK.map(w => {
+      const isUsed = used.includes(w);
+      const isSel = sel.ex1Chip === w;
+      return `<div class="bank-chip-wrap ${isUsed ? 'used' : ''} ${isSel ? 'selected' : ''}">
+        <button type="button" class="bank-chip-btn" data-ex1-chip="${escHtml(w)}">${escHtml(w)}</button>
+        ${makeSpeakBtn(w)}
+      </div>`;
+    }).join('');
+    const itemsHtml = EX1_ITEMS.map((it, i) => {
+      const val = state.answers.ex1[i];
+      const ok = val === it.ans;
+      const cls = checked ? (ok ? 'is-correct' : 'is-wrong') : '';
+      const slotCls = checked ? (ok ? 'correct' : 'wrong') : (val ? 'filled' : '') + (sel.ex1Slot === i ? ' active' : '');
+      const fullSent = `${it.pre} ${it.ans} ${it.post}`;
+      return `<div class="q-item ${cls}">
+        <div class="q-row">
+          <div class="q-text guard-copy">
+            <span class="q-num">${i + 1}.</span> ${escHtml(it.pre)}
+            <button type="button" class="slot-btn ${slotCls}" data-ex1-slot="${i}">${val ? escHtml(val) : 'tap word'}</button>
+            ${escHtml(it.post)}
+          </div>
+          ${makeSpeakBtn(fullSent)}
+        </div>
+        ${checked && !ok ? `<div class="q-feedback err">Correct answer: <strong>${escHtml(it.ans)}</strong> — ${escHtml(it.cue)}</div>` : ''}
+      </div>`;
+    }).join('');
+    return `<div class="word-bank guard-copy">${bankHtml}</div>${itemsHtml}`;
+  }
+
+  function renderEx2(checked) {
+    const used = state.answers.ex2.filter(Boolean);
+    const bankHtml = EX2_BANK.map(w => {
+      const isUsed = used.includes(w);
+      const isSel = sel.ex2Chip === w;
+      return `<div class="bank-chip-wrap ${isUsed ? 'used' : ''} ${isSel ? 'selected' : ''}">
+        <button type="button" class="bank-chip-btn" data-ex2-chip="${escHtml(w)}">${escHtml(w)}</button>
+        ${makeSpeakBtn(w)}
+      </div>`;
+    }).join('');
+    const itemsHtml = EX2_ITEMS.map((it, i) => {
+      const val = state.answers.ex2[i];
+      const ok = val === it.ans;
+      const cls = checked ? (ok ? 'is-correct' : 'is-wrong') : '';
+      const slotCls = checked ? (ok ? 'correct' : 'wrong') : (val ? 'filled' : '') + (sel.ex2Slot === i ? ' active' : '');
+      let diag = it.cue;
+      if ((val === 'the seaside' && it.ans === 'the coast') || (val === 'the coast' && it.ans === 'the seaside')) {
+        diag = 'Use “by the seaside” (beach/holiday town) vs. “on the coast” (geography/port/ships).';
+      }
+      const fullSent = `${it.pre} ${it.ans}${it.post.startsWith(',') || it.post.startsWith('.') ? '' : ' '}${it.post}`;
+      return `<div class="q-item ${cls}">
+        <div class="q-row">
+          <div class="q-text guard-copy">
+            <span class="q-num">${i + 1}.</span> ${escHtml(it.pre)}
+            <button type="button" class="slot-btn ${slotCls}" data-ex2-slot="${i}">${val ? escHtml(val) : 'tap phrase'}</button>${it.post.startsWith(',') || it.post.startsWith('.') ? '' : ' '}${escHtml(it.post)}
+          </div>
+          ${makeSpeakBtn(fullSent)}
+        </div>
+        ${checked && !ok ? `<div class="q-feedback err">Correct answer: <strong>${escHtml(it.ans)}</strong> — ${escHtml(diag)}</div>` : ''}
+      </div>`;
+    }).join('');
+    return `<div class="word-bank guard-copy">${bankHtml}</div>${itemsHtml}`;
+  }
+
+  function renderEx3(checked) {
+    function pills(idx) {
+      const c = EX3_CHOICES[idx];
+      const val = state.answers.ex3[idx];
+      return `<span class="choice-group">${c.opts.map(opt => {
+        let cls = '';
+        if (checked) {
+          if (opt === c.ans) cls = 'correct';
+          else if (opt === val) cls = 'wrong';
+        } else if (opt === val) {
+          cls = 'selected';
+        }
+        return `<button type="button" class="choice-pill ${cls}" data-ex3-idx="${idx}" data-ex3-val="${escHtml(opt)}">${escHtml(opt)}</button>`;
+      }).join('')}</span>`;
+    }
+    const fullStory = 'When I was a teenager, I didn’t like living with my parents, so I left home when I was 20 years old. At first, I rented a room in a flat – it wasn’t my flat, so I had to pay money every month to live there. I didn’t live there alone – I shared the flat with three other people. It was horrible. The other people never cleaned the flat, and we had a lot of arguments. So I moved out after a couple of weeks and stayed with some friends for about a week. Then I moved in with my brother and his family. They owned a big house in the suburbs. I lived with them for about six months, but then they moved house and went to live in a different city. So I had to find a new place to live. In the end, I moved back in with my parents. It’s much nicer now than when I first lived here. But now I’m saving money to buy a flat – hopefully I’ll have enough money in a few years.';
+
+    let wrongs = '';
+    if (checked) {
+      const notes = EX3_CHOICES.map((c, i) => state.answers.ex3[i] !== c.ans
+        ? `<li>Blank ${i + 1}: <strong>${c.ans}</strong> — ${escHtml(c.tip)}</li>` : '').filter(Boolean).join('');
+      if (notes) wrongs = `<div class="q-feedback err" style="margin-top:10px;"><strong>Review:</strong><ul style="margin:4px 0 0;padding-left:18px;">${notes}</ul></div>`;
+    }
+
+    return `<div style="margin-bottom:10px;">${makeSpeakBtn(fullStory, 'Listen to story')}</div>
+      <div class="story-box guard-copy">
+        When I was a teenager, I didn’t like living with my parents, so I ${pills(0)} home when I was 20 years old.
+        At first, I ${pills(1)} a room in a flat – it wasn’t my flat, so I had to pay money every month to live there.
+        I didn’t live there alone – I ${pills(2)} the flat with three other people. It was horrible.
+        The other people never cleaned the flat, and we had a lot of arguments. So I moved ${pills(3)} after a couple of weeks
+        and ${pills(4)} with some friends for about a week. Then I moved ${pills(5)} with my brother and his family.
+        They ${pills(6)} a big house in the suburbs. I lived with them for about six months, but then they ${pills(7)} house
+        and went to live in a different city. So I had to find a new place to live. In the end, I moved ${pills(8)} in with my parents.
+        It’s much nicer now than when I first lived here. But now I’m saving money to ${pills(9)} a flat – hopefully I’ll have enough money in a few years.
+      </div>${wrongs}`;
+  }
+
+  function renderEx4(checked) {
+    const unplaced = EX4_WORDS.filter(w => !state.answers.ex4[w]);
+    const bankHtml = unplaced.length
+      ? unplaced.map(w => `<div class="bank-chip-wrap ${sel.ex4Word === w ? 'selected' : ''}">
+          <button type="button" class="bank-chip-btn" data-ex4-word="${escHtml(w)}">${escHtml(w)}</button>
+          ${makeSpeakBtn(w)}
+        </div>`).join('')
+      : `<span style="font-size:0.88rem;color:var(--muted);">All 12 words placed! Tap any placed word below to move it back.</span>`;
+
+    const gridHtml = EX4_CATS.map(cat => {
+      const placed = EX4_WORDS.filter(w => state.answers.ex4[w] === cat.key);
+      const chips = placed.map(w => {
+        const ok = cat.words.includes(w);
+        const cls = checked ? (ok ? 'correct' : 'wrong') : '';
+        return `<button type="button" class="placed-chip ${cls}" data-ex4-remove="${escHtml(w)}">${escHtml(w)} ✕</button>`;
+      }).join('');
+      return `<div class="cat-bucket ${sel.ex4Bucket === cat.key ? 'active-bucket' : ''}" data-ex4-bucket="${cat.key}">
+        <div class="cat-bucket-head">
+          <span>${escHtml(cat.label)}</span>
+          <span class="cat-count">${placed.length} / 3</span>
+        </div>
+        <div class="cat-chips">${chips}</div>
+      </div>`;
+    }).join('');
+
+    let feedback = '';
+    if (checked) {
+      const wrongNotes = EX4_WORDS.filter(w => {
+        const cat = EX4_CATS.find(c => c.words.includes(w));
+        return state.answers.ex4[w] !== cat.key;
+      }).map(w => `<li><strong>${escHtml(w)}:</strong> ${escHtml(EX4_DEFS[w])}</li>`).join('');
+      if (wrongNotes) {
+        feedback = `<div class="q-feedback err" style="margin-top:12px;"><strong>Misplaced / missing words:</strong><ul style="margin:4px 0 0;padding-left:18px;">${wrongNotes}</ul></div>`;
+      }
+    }
+
+    return `<div class="word-bank guard-copy">${bankHtml}</div><div class="cat-grid">${gridHtml}</div>${feedback}`;
+  }
+
+  function renderEx5(checked) {
+    return EX5_ITEMS.map((it, i) => {
+      const val = state.answers.ex5[i];
+      const ok = val === it.ans;
+      const cls = checked ? (ok ? 'is-correct' : 'is-wrong') : '';
+      const pills = `<span class="choice-group">${it.opts.map(opt => {
+        let pCls = '';
+        if (checked) {
+          if (opt === it.ans) pCls = 'correct';
+          else if (opt === val) pCls = 'wrong';
+        } else if (opt === val) pCls = 'selected';
+        return `<button type="button" class="choice-pill ${pCls}" data-ex5-idx="${i}" data-ex5-val="${escHtml(opt)}">${escHtml(opt)}</button>`;
+      }).join('')}</span>`;
+      const fullSent = `${it.pre} ${it.ans}${it.post}`;
+      return `<div class="q-item ${cls}">
+        <div class="q-row">
+          <div class="q-text guard-copy"><span class="q-num">${i + 1}.</span> ${escHtml(it.pre)} ${pills}${escHtml(it.post)}</div>
+          ${makeSpeakBtn(fullSent)}
+        </div>
+        ${checked && !ok ? `<div class="q-feedback err">${escHtml(it.tip)}</div>` : ''}
+      </div>`;
+    }).join('');
+  }
+
+  function renderEx6(checked) {
+    const rules = `<details class="rules-box">
+      <summary style="cursor:pointer;font-weight:700;">📋 Past Simple Spelling Rules (click to open)</summary>
+      <ul>
+        <li>Verb ends in ‘e’ (e.g. hope → hoped) ${makeSpeakBtn('hope, hoped')}</li>
+        <li>Verb ends in vowel + ‘y’ (e.g. play → played) ${makeSpeakBtn('play, played')}</li>
+        <li>Verb ends in consonant + ‘y’ (e.g. try → tried) ${makeSpeakBtn('try, tried')}</li>
+        <li>One-syllable verb ends in one vowel + one consonant (e.g. rob → robbed) ${makeSpeakBtn('rob, robbed')}</li>
+        <li>Longer verb ends in one vowel + one consonant, stressed final syllable (e.g. regret → regretted) ${makeSpeakBtn('regret, regretted')}</li>
+        <li>Longer verb ends in one vowel + one consonant, unstressed final syllable (e.g. happen → happened) ${makeSpeakBtn('happen, happened')}</li>
+      </ul>
+    </details>`;
+    const items = EX6_ITEMS.map((it, i) => {
+      const val = state.answers.ex6[i] || '';
+      const nVal = normText(val);
+      const ok = nVal === normText(it.ans);
+      const cls = checked ? (ok ? 'is-correct' : 'is-wrong') : '';
+      const inCls = checked ? (ok ? 'correct' : 'wrong') : '';
+      const diag = EX6_DIAG[nVal] ? ` — ${EX6_DIAG[nVal]}` : '';
+      const fullSent = `${it.pre} ${it.ans} ${it.post}`;
+      return `<div class="q-item ${cls}">
+        <div class="q-row">
+          <div class="q-text guard-copy">
+            <span class="q-num">${i + 1}.</span> ${escHtml(it.pre)}
+            <input type="text" class="blank-input ${inCls}" data-ex6-idx="${i}" value="${escHtml(val)}" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="past simple">
+            <span class="verb-cue">(${escHtml(it.verb)})</span> ${escHtml(it.post)}
+          </div>
+          ${makeSpeakBtn(fullSent)}
+        </div>
+        ${checked && !ok ? `<div class="q-feedback err">Correct answer: <strong>${escHtml(it.ans)}</strong>${escHtml(diag)}</div>` : ''}
+      </div>`;
+    }).join('');
+    return rules + items;
+  }
+
+  function renderEx7(checked) {
+    return EX7_ITEMS.map((it, i) => {
+      const tokens = tokenizeEx7(it.text);
+      const picked = state.answers.ex7[i] || {};
+      const pickedKeys = Object.keys(picked).map(Number);
+      const foundCount = pickedKeys.length;
+
+      const tokHtml = tokens.map((t, idx) => {
+        const isSel = Object.prototype.hasOwnProperty.call(picked, idx);
+        const isErr = Object.prototype.hasOwnProperty.call(it.errors, idx);
+        let tCls = '';
+        if (checked) {
+          if (isSel && isErr) {
+            tCls = normText(picked[idx]) === normText(it.errors[idx]) ? 'tok-correct' : 'tok-found-wrong';
+          } else if (isSel && !isErr) {
+            tCls = 'tok-not-error';
+          } else if (!isSel && isErr) {
+            tCls = 'tok-missed';
+          }
+        } else if (isSel) {
+          tCls = 'selected';
+        }
+        return `<button type="button" class="word-token ${tCls}" data-ex7-sent="${i}" data-ex7-tok="${idx}">${escHtml(t.word)}</button>${t.trail ? `<span style="margin-left:-3px;font-weight:600;">${escHtml(t.trail)}</span>` : ''}`;
+      }).join('');
+
+      const editsHtml = pickedKeys.map(idx => {
+        const origWord = tokens[idx].word;
+        const val = picked[idx] || '';
+        const isErr = Object.prototype.hasOwnProperty.call(it.errors, idx);
+        const rightForm = isErr ? it.errors[idx] : null;
+        const ok = isErr && normText(val) === normText(rightForm);
+        const inCls = checked ? (ok ? 'correct' : 'wrong') : '';
+        return `<div class="ex7-edit-row">
+          <span>Change “<strong>${escHtml(origWord)}</strong>” →</span>
+          <input type="text" class="blank-input ${inCls}" style="width:120px;" data-ex7-input-sent="${i}" data-ex7-input-tok="${idx}" value="${escHtml(val)}" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="past form">
+          <button type="button" class="btn-sm" data-ex7-remove-sent="${i}" data-ex7-remove-tok="${idx}" title="Unselect word">✕</button>
+          ${checked && isErr && ok ? `<span style="color:var(--emerald);font-weight:700;">+2 pts</span>` : ''}
+          ${checked && isErr && !ok ? `<span style="color:var(--amber);font-weight:700;">+1 pt found • → <strong>${escHtml(rightForm)}</strong></span>` : ''}
+          ${checked && !isErr ? `<span style="color:var(--amber);font-weight:700;">Not an error</span>` : ''}
+        </div>`;
+      }).join('');
+
+      let missedHtml = '';
+      if (checked) {
+        const missed = Object.keys(it.errors).filter(k => !Object.prototype.hasOwnProperty.call(picked, k))
+          .map(k => `<strong>${escHtml(tokens[k].word)}</strong> → <strong>${escHtml(it.errors[k])}</strong>`);
+        if (missed.length) {
+          missedHtml = `<div class="q-feedback err">Missed error(s): ${missed.join(', ')}</div>`;
+        }
+      }
+
+      return `<div class="q-item">
+        <div class="q-row" style="margin-bottom:6px;">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="q-num">${i + 1}.</span>
+            <span class="found-counter">${foundCount} / ${it.count} found</span>
+            <span style="font-size:0.82rem;color:var(--muted);">(${it.count} change${it.count > 1 ? 's' : ''})</span>
+          </div>
+          ${makeSpeakBtn(it.text)}
+        </div>
+        <div class="token-sentence guard-copy">${tokHtml}</div>
+        ${editsHtml ? `<div class="ex7-edits">${editsHtml}</div>` : ''}
+        ${missedHtml}
+      </div>`;
+    }).join('');
+  }
+
+  function renderEx8(checked) {
+    return EX8_ITEMS.map((it, i) => {
+      const val = state.answers.ex8[i] || '';
+      const nVal = normText(val);
+      const ok = it.locked || nVal === normText(it.ans);
+      const cls = checked && !it.locked ? (ok ? 'is-correct' : 'is-wrong') : '';
+      const inCls = checked && !it.locked ? (ok ? 'correct' : 'wrong') : '';
+      const isUncontracted = it.uncontracted && it.uncontracted.includes(nVal);
+      const fullSent = `${it.pre} ${it.ans} ${it.post}`;
+      return `<div class="q-item ${cls}">
+        <div class="q-row">
+          <div class="q-text guard-copy">
+            <span class="q-num">${i + 1}.</span> ${escHtml(it.pre)}
+            <input type="text" class="blank-input ${inCls}" style="width:155px;" data-ex8-idx="${i}" value="${escHtml(val)}" ${it.locked ? 'disabled' : ''} autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="negative form">
+            <span class="verb-cue">(${escHtml(it.verb)})</span> ${escHtml(it.post)}
+          </div>
+          ${makeSpeakBtn(fullSent)}
+        </div>
+        ${checked && !it.locked && !ok ? `<div class="q-feedback err">${isUncontracted
+          ? `Your grammar is right, but please use the contraction (<strong>${escHtml(it.ans)}</strong>) as instructed.`
+          : `Correct answer: <strong>${escHtml(it.ans)}</strong>`}</div>` : ''}
+      </div>`;
+    }).join('');
+  }
+
+  function renderEx9(checked) {
+    return EX9_ITEMS.map((it, i) => {
+      const order = state.answers.ex9[i] || [];
+      const builtWords = order.map(idx => it.tiles[idx]);
+      const builtNorm = normText(builtWords.join(' '));
+      const ok = it.ans.some(a => normText(a) === builtNorm);
+      const stripCls = checked ? (ok ? 'is-correct' : 'is-wrong') : '';
+
+      const placedHtml = order.map((tileIdx, pos) => {
+        let w = it.tiles[tileIdx];
+        if (pos === 0) w = w.charAt(0).toUpperCase() + w.slice(1);
+        return `<button type="button" class="word-tile placed" data-ex9-remove-q="${i}" data-ex9-remove-pos="${pos}">${escHtml(w)}</button>`;
+      }).join('');
+
+      const bankHtml = it.tiles.map((w, tileIdx) => {
+        if (order.includes(tileIdx)) return '';
+        return `<button type="button" class="word-tile" data-ex9-add-q="${i}" data-ex9-add-idx="${tileIdx}">${escHtml(w)}</button>`;
+      }).join('');
+
+      const speakSentence = builtWords.length ? `${builtWords.join(' ')}?` : `${it.ans[0]}?`;
+      const dispAns = it.ans[0].charAt(0).toUpperCase() + it.ans[0].slice(1) + '?';
+
+      return `<div class="q-item">
+        <div class="q-row" style="margin-bottom:6px;">
+          <span class="q-num">${i + 1}.</span>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <button type="button" class="btn-sm" data-ex9-clear="${i}">Clear</button>
+            ${makeSpeakBtn(speakSentence)}
+          </div>
+        </div>
+        <div class="order-strip ${stripCls}">
+          ${placedHtml || `<span style="font-size:0.84rem;color:var(--muted);">Tap tiles below to build the question…</span>`}
+          <span class="q-mark-fixed">?</span>
+        </div>
+        <div class="tile-bank guard-copy">${bankHtml}</div>
+        ${checked && !ok ? `<div class="q-feedback err">Correct order: <strong>${escHtml(dispAns)}</strong></div>` : ''}
+      </div>`;
+    }).join('');
+  }
+
+  function renderEx10(checked) {
+    const used = state.answers.ex10.filter(Boolean);
+    const bankHtml = EX10_BANK.map(w => {
+      const isUsed = used.includes(w);
+      const isSel = sel.ex10Chip === w;
+      return `<div class="bank-chip-wrap ${isUsed ? 'used' : ''} ${isSel ? 'selected' : ''}">
+        <button type="button" class="bank-chip-btn" data-ex10-chip="${escHtml(w)}">${escHtml(w)}</button>
+        ${makeSpeakBtn(w)}
+      </div>`;
+    }).join('');
+
+    const itemsHtml = EX10_ITEMS.map((it, i) => {
+      const val = state.answers.ex10[i];
+      const ok = val === it.ans;
+      const cls = checked ? (ok ? 'is-correct' : 'is-wrong') : '';
+      const slotCls = checked ? (ok ? 'correct' : 'wrong') : (val ? 'filled' : '') + (sel.ex10Slot === i ? ' active' : '');
+      return `<div class="q-item ${cls}">
+        <div class="q-row">
+          <div class="q-text guard-copy">
+            <div><span class="q-num">${i + 1}.</span> <strong>${escHtml(it.q)}</strong></div>
+            <button type="button" class="slot-btn wide ${slotCls}" style="margin-top:6px;" data-ex10-slot="${i}">${val ? escHtml(val) : 'Tap answer chip, then tap here'}</button>
+          </div>
+          ${makeSpeakBtn(`${it.q} ${it.ans}`)}
+        </div>
+        ${checked && !ok ? `<div class="q-feedback err">Correct match: <strong>${escHtml(it.ans)}</strong></div>` : ''}
+      </div>`;
+    }).join('');
+    return `<div class="word-bank guard-copy">${bankHtml}</div>${itemsHtml}`;
+  }
+
+  /* ==========================================================================
+     RESULTS SCREEN, SUMMARY TEXT, PNG RECEIPT & TELEGRAM SHARE
+     ========================================================================== */
+  function buildSummaryText() {
+    const pts = totalScore();
+    const pct = Math.round((pts / TOTAL_POINTS) * 100);
+    const name = state.studentName || 'Student';
+    const dateStr = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+    const s = idx => scoreEx(idx).score;
+    return [
+      '📘 Mindset for IELTS – Unit 2: Grammar & Vocabulary',
+      `👤 Student: ${name}`,
+      `📅 Date: ${dateStr}`,
+      `🏆 Score: ${pts} / ${TOTAL_POINTS} (${pct}%)`,
+      `⏱ Time: ${formatTime(state.elapsedSec || 0)} | 💡 Hints used: ${state.hintsUsed || 0}`,
+      '',
+      `Ex 1: ${s(1)}/8 | Ex 2: ${s(2)}/8 | Ex 3: ${s(3)}/10 | Ex 4: ${s(4)}/12 | Ex 5: ${s(5)}/8`,
+      `Ex 6: ${s(6)}/10 | Ex 7: ${s(7)}/30 | Ex 8: ${s(8)}/6 | Ex 9: ${s(9)}/8 | Ex 10: ${s(10)}/7`,
+      '',
+      SIGNATURE_TEXT,
+      `Telegram: ${TELEGRAM_HANDLE}`
+    ].join('\n');
+  }
+
+  function renderPersonalizedTipsHtml() {
+    const weak = EX_META.map(ex => ({ ex, sc: scoreEx(ex.id) }))
+      .filter(x => (x.sc.score / x.sc.total) < 0.8);
+    if (!weak.length) {
+      return `<div class="tip-item"><h4>🌟 Excellent Score Across Unit 2!</h4><p>You scored 80%+ on every exercise. Now try speaking aloud with the IELTS Speaking Part 1 prompt below to build fluency.</p></div>`;
+    }
+    return `<div class="tip-item">
+      <h4>🎯 Personalized Focus Areas</h4>
+      <ul style="margin:6px 0 0;padding-left:18px;font-size:0.88rem;">
+        ${weak.map(w => `<li><strong>${w.ex.short} (${escHtml(w.ex.title)}):</strong> ${w.sc.score}/${w.sc.total} — Review this exercise using Retry Mistakes and listen to the UK audio examples.</li>`).join('')}
+      </ul>
+    </div>`;
+  }
+
+  function renderResults(root) {
+    const pts = totalScore();
+    const pct = Math.round((pts / TOTAL_POINTS) * 100);
+    const tier = tierInfo(pct);
+    const dateStr = new Date().toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+
+    const bdHtml = EX_META.map(ex => {
+      const sc = scoreEx(ex.id);
+      const p = Math.round((sc.score / sc.total) * 100);
+      const color = p >= 80 ? 'var(--emerald)' : p >= 50 ? 'var(--amber)' : 'var(--red)';
+      return `<div class="bd-row">
+        <div class="bd-top">
+          <span>${ex.short}: ${escHtml(ex.title)}</span>
+          <span>${sc.score} / ${sc.total}</span>
+        </div>
+        <div class="bd-bar"><div class="bd-fill" style="width:${p}%;background:${color};"></div></div>
+        <div class="bd-actions">
+          <span>${p}%</span>
+          <button type="button" class="btn-sm no-print" data-jump="${ex.id}">Jump to Fix</button>
+        </div>
+      </div>`;
+    }).join('');
+
+    root.innerHTML = `
+      <div class="results-hero">
+        <div class="score-ring" style="--pct:${pct}%;">
+          <div class="score-ring-inner">
+            <span class="score-ring-pct">${pct}%</span>
+            <span class="score-ring-sub">${pts} / ${TOTAL_POINTS}</span>
+          </div>
+        </div>
+        <div class="hero-info">
+          <span class="hero-tier">${escHtml(tier.label)}</span>
+          <h2>${escHtml(state.studentName || 'Great Work!')}</h2>
+          <p style="margin:0 0 6px;font-size:0.95rem;">${escHtml(tier.msg)}</p>
+          <div class="hero-meta">📅 ${escHtml(dateStr)} &nbsp;|&nbsp; ⏱ Time: ${formatTime(state.elapsedSec || 0)} &nbsp;|&nbsp; 💡 Hints used: ${state.hintsUsed || 0}</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="results-actions no-print">
+          <button type="button" class="btn-telegram" id="resShareTgBtn">✈ Share to Telegram</button>
+          <button type="button" class="btn-primary" id="resDownloadPngBtn">🖼 Download PNG Score Receipt</button>
+          <button type="button" id="resCopyBtn">📋 Copy Score Summary</button>
+          <button type="button" id="resPrintBtn">🖨 Print / Save PDF</button>
+          <button type="button" class="btn-amber" id="resRetryAllBtn">↺ Retry Only Mistakes</button>
+          <button type="button" id="resFlashcardsBtn">🗂 Review Unit Flashcards</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 12px;">Exercise-by-Exercise Breakdown</h3>
+        <div class="breakdown-grid">${bdHtml}</div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin:0 0 10px;">Tips to Improve Your Knowledge</h3>
+        ${renderPersonalizedTipsHtml()}
+        <div class="tip-item">
+          <h4>🗣 IELTS Speaking Part 1 Mini-Prompt</h4>
+          <p>Say aloud: <em>“Where did you grow up? What do you like or dislike about your neighbourhood?”</em> Try to use 3–4 words from Unit 2 (e.g. <strong>suburbs, leafy, crowded, historic, quiet, outskirts</strong>).</p>
+        </div>
+        <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <button type="button" class="btn-sm no-print" id="resMoreTipsBtn">Open All 6 Study Tips &amp; Flashcards</button>
+          <button type="button" class="btn-sm btn-red no-print" id="resStartFreshBtn">Start Fresh (Reset All)</button>
+        </div>
+      </div>
+    `;
+  }
+
+  /* High-DPI PNG Score Receipt Generator (Canvas) */
+  function generateScorePng(callback) {
+    const W = 760, H = 1040, scale = 2;
+    const canvas = document.createElement('canvas');
+    canvas.width = W * scale;
+    canvas.height = H * scale;
+    const ctx = canvas.getContext('2d');
+    ctx.scale(scale, scale);
+
+    // Background
+    ctx.fillStyle = '#f1f5f9';
+    ctx.fillRect(0, 0, W, H);
+
+    // Header gradient
+    const grad = ctx.createLinearGradient(0, 0, W, 240);
+    grad.addColorStop(0, '#0f172a');
+    grad.addColorStop(1, '#1d4ed8');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, W, 245);
+
+    ctx.fillStyle = '#93c5fd';
+    ctx.font = 'bold 16px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif';
+    ctx.fillText('MINDSET FOR IELTS – UNIT 2', 42, 54);
+
+    ctx.fillStyle = '#ffffff';
+    ctx.font = 'bold 34px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif';
+    ctx.fillText('Grammar & Vocabulary', 42, 98);
+
+    const pts = totalScore();
+    const pct = Math.round((pts / TOTAL_POINTS) * 100);
+    const tier = tierInfo(pct);
+
+    // Tier pill
+    ctx.fillStyle = 'rgba(255,255,255,0.2)';
+    roundRect(ctx, 42, 120, 220, 32, 16);
+    ctx.fill();
+    ctx.fillStyle = '#ffffff';
+    ctx.font = 'bold 14px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif';
+    ctx.fillText(tier.label, 58, 141);
+
+    // Student meta
+    ctx.fillStyle = '#e2e8f0';
+    ctx.font = '16px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif';
+    ctx.fillText(`Student: ${state.studentName || 'Student'}`, 42, 184);
+    const dateStr = new Date().toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+    ctx.fillText(`Date: ${dateStr}   •   Time: ${formatTime(state.elapsedSec || 0)}   •   Hints: ${state.hintsUsed || 0}`, 42, 212);
+
+    // Score circle on right
+    const cx = W - 115, cy = 122, r = 68;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI * 2);
+    ctx.strokeStyle = 'rgba(255,255,255,0.22)';
+    ctx.lineWidth = 12;
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + (Math.PI * 2 * (pct / 100)));
+    ctx.strokeStyle = '#38bdf8';
+    ctx.lineWidth = 12;
+    ctx.lineCap = 'round';
+    ctx.stroke();
+
+    ctx.fillStyle = '#ffffff';
+    ctx.textAlign = 'center';
+    ctx.font = 'bold 30px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif';
+    ctx.fillText(`${pct}%`, cx, cy + 6);
+    ctx.fillStyle = '#cbd5e1';
+    ctx.font = 'bold 14px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif';
+    ctx.fillText(`${pts} / ${TOTAL_POINTS}`, cx, cy + 28);
+    ctx.textAlign = 'left';
+
+    // Breakdown Card
+    ctx.fillStyle = '#ffffff';
+    roundRect(ctx, 32, 275, W - 64, 650, 16);
+    ctx.fill();
+    ctx.strokeStyle = '#cbd5e1';
+    ctx.lineWidth = 1;
+    ctx.stroke();
+
+    ctx.fillStyle = '#0f172a';
+    ctx.font = 'bold 20px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif';
+    ctx.fillText('Exercise Score Breakdown', 58, 318);
+
+    EX_META.forEach((ex, idx) => {
+      const sc = scoreEx(ex.id);
+      const p = sc.score / sc.total;
+      const y = 358 + idx * 54;
+
+      ctx.fillStyle = '#0f172a';
+      ctx.font = 'bold 15px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif';
+      ctx.fillText(`${ex.short}: ${ex.title}`, 58, y);
+
+      ctx.textAlign = 'right';
+      ctx.fillStyle = '#475569';
+      ctx.fillText(`${sc.score} / ${sc.total}`, W - 58, y);
+      ctx.textAlign = 'left';
+
+      // Bar track
+      ctx.fillStyle = '#e2e8f0';
+      roundRect(ctx, 58, y + 10, W - 116, 12, 6);
+      ctx.fill();
+
+      // Bar fill
+      ctx.fillStyle = p >= 0.8 ? '#059669' : p >= 0.5 ? '#d97706' : '#dc2626';
+      if (p > 0) {
+        roundRect(ctx, 58, y + 10, Math.max(12, (W - 116) * p), 12, 6);
+        ctx.fill();
+      }
+    });
+
+    // Footer Signature
+    ctx.fillStyle = '#0f172a';
+    ctx.textAlign = 'center';
+    ctx.font = 'bold 19px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif';
+    ctx.fillText(SIGNATURE_TEXT, W / 2, 968);
+
+    ctx.fillStyle = '#229ED9';
+    roundRect(ctx, W / 2 - 115, 984, 230, 34, 17);
+    ctx.fill();
+    ctx.fillStyle = '#ffffff';
+    ctx.font = 'bold 15px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif';
+    ctx.fillText(`Telegram: ${TELEGRAM_HANDLE}`, W / 2, 1006);
+
+    lastPngDataUrl = canvas.toDataURL('image/png');
+    canvas.toBlob(blob => {
+      lastPngBlob = blob;
+      if (callback) callback(blob, lastPngDataUrl);
+    }, 'image/png');
+  }
+
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function triggerDownloadPng() {
+    generateScorePng((blob, dataUrl) => {
+      const fname = `mindset-unit2-score-${sanitizeFilename(state.studentName)}.png`;
+      const a = document.createElement('a');
+      a.href = dataUrl;
+      a.download = fname;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+
+      document.getElementById('pngPreviewImg').src = dataUrl;
+      const dl = document.getElementById('pngDownloadLink');
+      dl.href = dataUrl;
+      dl.download = fname;
+      document.getElementById('pngModal').classList.remove('hidden');
+      showToast('PNG Score Receipt downloaded!');
+    });
+  }
+
+  function shareToTelegram() {
+    const summaryText = buildSummaryText();
+    generateScorePng(async blob => {
+      try {
+        if (blob && navigator.canShare) {
+          const fname = `mindset-unit2-score-${sanitizeFilename(state.studentName)}.png`;
+          const file = new File([blob], fname, { type: 'image/png' });
+          if (navigator.canShare({ files: [file] })) {
+            await navigator.share({
+              title: 'Mindset for IELTS – Unit 2 Score',
+              text: summaryText,
+              files: [file]
+            });
+            return;
+          }
+        }
+      } catch (e) {
+        // Fallback to Telegram share URL below
+      }
+      copyText(summaryText, true);
+      const url = `https://t.me/share/url?url=${encodeURIComponent(TELEGRAM_URL)}&text=${encodeURIComponent(summaryText)}`;
+      window.open(url, '_blank', 'noopener');
+      showToast('Summary copied & opening Telegram…');
+    });
+  }
+
+  function copyText(text, silent) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      if (!silent) showToast('Score summary copied to clipboard!');
+    } catch (e) {
+      if (!silent) showToast('Please select and copy manually.');
+    }
+  }
+
+  /* ==========================================================================
+     RETRY MISTAKES & RESET
+     ========================================================================== */
+  function retryMistakesFor(exId) {
+    const a = state.answers;
+    if (exId === 1) {
+      EX1_ITEMS.forEach((it, i) => { if (a.ex1[i] !== it.ans) a.ex1[i] = ''; });
+    } else if (exId === 2) {
+      EX2_ITEMS.forEach((it, i) => { if (a.ex2[i] !== it.ans) a.ex2[i] = ''; });
+    } else if (exId === 3) {
+      EX3_CHOICES.forEach((it, i) => { if (a.ex3[i] !== it.ans) a.ex3[i] = ''; });
+    } else if (exId === 4) {
+      EX4_CATS.forEach(c => c.words.forEach(w => { if (a.ex4[w] !== c.key) delete a.ex4[w]; }));
+    } else if (exId === 5) {
+      EX5_ITEMS.forEach((it, i) => { if (a.ex5[i] !== it.ans) a.ex5[i] = ''; });
+    } else if (exId === 6) {
+      EX6_ITEMS.forEach((it, i) => { if (normText(a.ex6[i]) !== normText(it.ans)) a.ex6[i] = ''; });
+    } else if (exId === 7) {
+      EX7_ITEMS.forEach((it, i) => {
+        const picked = a.ex7[i] || {};
+        const keep = {};
+        Object.keys(it.errors).forEach(k => {
+          if (Object.prototype.hasOwnProperty.call(picked, k) && normText(picked[k]) === normText(it.errors[k])) {
+            keep[k] = picked[k];
+          }
+        });
+        a.ex7[i] = keep;
+      });
+    } else if (exId === 8) {
+      EX8_ITEMS.forEach((it, i) => {
+        if (!it.locked && normText(a.ex8[i]) !== normText(it.ans)) a.ex8[i] = '';
+      });
+    } else if (exId === 9) {
+      EX9_ITEMS.forEach((it, i) => {
+        const built = normText((a.ex9[i] || []).map(idx => it.tiles[idx]).join(' '));
+        if (!it.ans.some(ok => normText(ok) === built)) a.ex9[i] = [];
+      });
+    } else if (exId === 10) {
+      EX10_ITEMS.forEach((it, i) => { if (a.ex10[i] !== it.ans) a.ex10[i] = ''; });
+    }
+    delete state.checked[exId];
+    saveState();
+  }
+
+  function resetExercise(exId) {
+    const base = defaultState().answers;
+    state.answers['ex' + exId] = base['ex' + exId];
+    delete state.checked[exId];
+    saveState();
+    renderApp();
+  }
+
+  /* ==========================================================================
+     STUDY TIPS & FLASHCARDS MODAL
+     ========================================================================== */
+  function openTipsModal(tab) {
+    document.getElementById('tipsModal').classList.remove('hidden');
+    switchTipsTab(tab || 'tips');
+  }
+
+  function switchTipsTab(tab) {
+    document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    document.getElementById('tabTipsContent').classList.toggle('hidden', tab !== 'tips');
+    document.getElementById('tabCardsContent').classList.toggle('hidden', tab !== 'cards');
+    if (tab === 'tips') renderTipsTab();
+    else renderFlashcardsTab();
+  }
+
+  function renderTipsTab() {
+    document.getElementById('tabTipsContent').innerHTML = `
+      ${renderPersonalizedTipsHtml()}
+      <div class="tip-item"><h4>1. Learn Preposition + Place Chunks</h4><p>Memorise full phrases, not single nouns: <em>by the seaside</em>, <em>on the coast</em>, <em>on the outskirts of</em>, <em>in the suburbs</em>, <em>in the countryside</em>.</p></div>
+      <div class="tip-item"><h4>2. Group Housing Verbs &amp; Phrasal Verbs by Action</h4><p>Compare <em>move in</em> (enter a new home), <em>move out</em> (leave), <em>move back in</em> (return), <em>move house</em> (change home), <em>rent</em> vs. <em>buy</em> vs. <em>own</em>.</p></div>
+      <div class="tip-item"><h4>3. Tap Out Syllable Stress for “-ed” Endings</h4><p>Say longer verbs aloud: <em>VIS-it → visited</em> (no double t) vs. <em>pre-FER → preferred</em> (double r). Practice /t/, /d/, /ɪd/ endings with the UK speaker buttons!</p></div>
+      <div class="tip-item"><h4>4. Learn Irregular Verbs in Sound Families</h4><p>bought / brought / fought • built / lent / sent • felt / left • grew / knew / threw • rose / chose / drove.</p></div>
+      <div class="tip-item"><h4>5. Master Q-A-S-I &amp; Negative Contractions</h4><p>Questions follow <strong>Q</strong>uestion word + <strong>A</strong>uxiliary + <strong>S</strong>ubject + <strong>I</strong>nfinitive. Negatives use <em>didn’t + base verb</em> (never past form).</p></div>
+      <div class="tip-item"><h4>6. Real IELTS Speaking Part 1 Practice + Spaced Review</h4><p>Answer aloud: <em>“Where did you grow up? What do you like or dislike about your neighbourhood?”</em> Use 3–4 Unit 2 words. Review flashcards on <strong>Day 1, Day 3, and Day 7</strong>.</p></div>
+    `;
+  }
+
+  function filterFlashcards(cat) {
+    fcFilter = cat;
+    fcDeck = cat === 'All' ? FLASHCARDS.slice() : FLASHCARDS.filter(c => c.cat === cat);
+    fcIdx = 0;
+    fcFlipped = false;
+    renderFlashcardsTab();
+  }
+
+  function renderFlashcardsTab() {
+    const card = fcDeck[fcIdx] || FLASHCARDS[0];
+    document.getElementById('tabCardsContent').innerHTML = `
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+        ${['All', 'Vocabulary', 'Irregular Verbs'].map(f => `<button type="button" class="btn-sm ${fcFilter === f ? 'btn-primary' : ''}" data-fc-filter="${f}">${f}</button>`).join('')}
+        <button type="button" class="btn-sm" id="fcShuffleBtn">🔀 Shuffle</button>
+      </div>
+      <div class="flashcard-stage">
+        <div class="flashcard ${fcFlipped ? 'flipped' : ''}" id="flashcardEl">
+          <div class="fc-face fc-front">
+            <span class="fc-cat">${escHtml(card.cat)} • ${fcIdx + 1} / ${fcDeck.length}</span>
+            <div class="fc-word">${escHtml(card.front)}</div>
+            <div style="margin-top:8px;">${makeSpeakBtn(card.front, 'Listen')}</div>
+            <span class="fc-sub" style="margin-top:10px;">Tap card to flip</span>
+          </div>
+          <div class="fc-face fc-back">
+            <span class="fc-cat">Meaning / Past Form</span>
+            <div class="fc-word" style="font-size:1.25rem;">${escHtml(card.back)}</div>
+            <span class="fc-sub" style="margin-top:10px;">Tap card to flip back</span>
+          </div>
+        </div>
+      </div>
+      <div class="fc-nav">
+        <button type="button" id="fcPrevBtn">← Prev</button>
+        <button type="button" class="btn-primary" id="fcFlipBtn">Flip Card</button>
+        <button type="button" id="fcNextBtn">Next →</button>
+      </div>
+    `;
+  }
+
+  /* ==========================================================================
+     EVENT DELEGATION
+     ========================================================================== */
+  // Light Copy/Paste Guard strictly on .guard-copy
+  ['copy', 'cut', 'contextmenu'].forEach(evtName => {
+    document.addEventListener(evtName, e => {
+      if (e.target.closest('.guard-copy') && !e.target.closest('input, textarea')) {
+        e.preventDefault();
+      }
+    });
+  });
+
+  document.addEventListener('click', e => {
+    const t = e.target;
+
+    // Speaker buttons (always stop propagation so chips aren't selected)
+    const speakEl = t.closest('[data-speak]');
+    if (speakEl) {
+      e.stopPropagation();
+      speakText(speakEl.dataset.speak, speakEl);
+      return;
+    }
+
+    // Close modals
+    const closeBtn = t.closest('[data-close-modal]');
+    if (closeBtn) {
+      document.getElementById(closeBtn.dataset.closeModal).classList.add('hidden');
+      return;
+    }
+    if (t.classList.contains('modal-backdrop')) {
+      t.classList.add('hidden');
+      return;
+    }
+
+    // Jump to exercise or results
+    const jumpEl = t.closest('[data-jump]');
+    if (jumpEl) {
+      const target = jumpEl.dataset.jump;
+      if (target === 'results') {
+        // Check any attempted but unchecked exercises
+        for (let i = 1; i <= 10; i++) {
+          if (isAttempted(i) && !state.checked[i]) state.checked[i] = true;
+        }
+        state.activeEx = 'results';
+      } else {
+        state.activeEx = Number(target);
+      }
+      saveState();
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+
+    // Check / Retry / Hint / Reset
+    const checkBtn = t.closest('[data-check-ex]');
+    if (checkBtn) {
+      const id = Number(checkBtn.dataset.checkEx);
+      state.checked[id] = true;
+      saveState();
+      renderApp();
+      const sc = scoreEx(id);
+      showToast(`Exercise ${id}: ${sc.score} / ${sc.total} pts`);
+      return;
+    }
+    const retryBtn = t.closest('[data-retry-ex]');
+    if (retryBtn) {
+      retryMistakesFor(Number(retryBtn.dataset.retryEx));
+      renderApp();
+      showToast('Wrong answers cleared. Try again!');
+      return;
+    }
+    const hintBtn = t.closest('[data-hint-ex]');
+    if (hintBtn) {
+      const id = Number(hintBtn.dataset.hintEx);
+      if (!state.hintsShown[id]) {
+        state.hintsShown[id] = true;
+        state.hintsUsed = (state.hintsUsed || 0) + 1;
+      } else {
+        state.hintsShown[id] = false;
+      }
+      saveState();
+      renderApp();
+      return;
+    }
+    const resetBtn = t.closest('[data-reset-ex]');
+    if (resetBtn) {
+      resetExercise(Number(resetBtn.dataset.resetEx));
+      return;
+    }
+
+    // Ex 1 tap-to-place
+    const ex1Chip = t.closest('[data-ex1-chip]');
+    if (ex1Chip) {
+      const w = ex1Chip.dataset.ex1Chip;
+      if (sel.ex1Slot !== null) {
+        state.answers.ex1[sel.ex1Slot] = w;
+        sel.ex1Slot = null; sel.ex1Chip = null;
+        saveState();
+      } else {
+        sel.ex1Chip = sel.ex1Chip === w ? null : w;
+      }
+      renderApp();
+      return;
+    }
+    const ex1Slot = t.closest('[data-ex1-slot]');
+    if (ex1Slot) {
+      const i = Number(ex1Slot.dataset.ex1Slot);
+      if (sel.ex1Chip) {
+        state.answers.ex1[i] = sel.ex1Chip;
+        sel.ex1Chip = null; sel.ex1Slot = null;
+        saveState();
+      } else if (state.answers.ex1[i]) {
+        state.answers.ex1[i] = '';
+        saveState();
+      } else {
+        sel.ex1Slot = sel.ex1Slot === i ? null : i;
+      }
+      renderApp();
+      return;
+    }
+
+    // Ex 2 tap-to-place
+    const ex2Chip = t.closest('[data-ex2-chip]');
+    if (ex2Chip) {
+      const w = ex2Chip.dataset.ex2Chip;
+      if (sel.ex2Slot !== null) {
+        state.answers.ex2[sel.ex2Slot] = w;
+        sel.ex2Slot = null; sel.ex2Chip = null;
+        saveState();
+      } else {
+        sel.ex2Chip = sel.ex2Chip === w ? null : w;
+      }
+      renderApp();
+      return;
+    }
+    const ex2Slot = t.closest('[data-ex2-slot]');
+    if (ex2Slot) {
+      const i = Number(ex2Slot.dataset.ex2Slot);
+      if (sel.ex2Chip) {
+        state.answers.ex2[i] = sel.ex2Chip;
+        sel.ex2Chip = null; sel.ex2Slot = null;
+        saveState();
+      } else if (state.answers.ex2[i]) {
+        state.answers.ex2[i] = '';
+        saveState();
+      } else {
+        sel.ex2Slot = sel.ex2Slot === i ? null : i;
+      }
+      renderApp();
+      return;
+    }
+
+    // Ex 3 choice pills
+    const ex3Pill = t.closest('[data-ex3-idx]');
+    if (ex3Pill) {
+      state.answers.ex3[Number(ex3Pill.dataset.ex3Idx)] = ex3Pill.dataset.ex3Val;
+      saveState();
+      renderApp();
+      return;
+    }
+
+    // Ex 4 categorise
+    const ex4Word = t.closest('[data-ex4-word]');
+    if (ex4Word) {
+      const w = ex4Word.dataset.ex4Word;
+      if (sel.ex4Bucket) {
+        state.answers.ex4[w] = sel.ex4Bucket;
+        saveState();
+      } else {
+        sel.ex4Word = sel.ex4Word === w ? null : w;
+      }
+      renderApp();
+      return;
+    }
+    const ex4Rem = t.closest('[data-ex4-remove]');
+    if (ex4Rem) {
+      e.stopPropagation();
+      delete state.answers.ex4[ex4Rem.dataset.ex4Remove];
+      saveState();
+      renderApp();
+      return;
+    }
+    const ex4Bucket = t.closest('[data-ex4-bucket]');
+    if (ex4Bucket) {
+      const b = ex4Bucket.dataset.ex4Bucket;
+      if (sel.ex4Word) {
+        state.answers.ex4[sel.ex4Word] = b;
+        sel.ex4Word = null;
+        saveState();
+      } else {
+        sel.ex4Bucket = sel.ex4Bucket === b ? null : b;
+      }
+      renderApp();
+      return;
+    }
+
+    // Ex 5 choice pills
+    const ex5Pill = t.closest('[data-ex5-idx]');
+    if (ex5Pill) {
+      state.answers.ex5[Number(ex5Pill.dataset.ex5Idx)] = ex5Pill.dataset.ex5Val;
+      saveState();
+      renderApp();
+      return;
+    }
+
+    // Ex 7 token toggle & remove
+    const tokBtn = t.closest('[data-ex7-sent]');
+    if (tokBtn) {
+      const si = Number(tokBtn.dataset.ex7Sent);
+      const ti = Number(tokBtn.dataset.ex7Tok);
+      const picked = state.answers.ex7[si] || {};
+      if (Object.prototype.hasOwnProperty.call(picked, ti)) {
+        delete picked[ti];
+      } else {
+        const limit = EX7_ITEMS[si].count;
+        if (Object.keys(picked).length >= limit) {
+          showToast(`You already selected ${limit} word${limit > 1 ? 's' : ''} here. Unselect one first.`);
+          return;
+        }
+        picked[ti] = '';
+      }
+      state.answers.ex7[si] = picked;
+      saveState();
+      renderApp();
+      return;
+    }
+    const ex7Rem = t.closest('[data-ex7-remove-sent]');
+    if (ex7Rem) {
+      const si = Number(ex7Rem.dataset.ex7RemoveSent);
+      const ti = Number(ex7Rem.dataset.ex7RemoveTok);
+      if (state.answers.ex7[si]) delete state.answers.ex7[si][ti];
+      saveState();
+      renderApp();
+      return;
+    }
+
+    // Ex 9 word order tiles
+    const ex9Add = t.closest('[data-ex9-add-q]');
+    if (ex9Add) {
+      const qi = Number(ex9Add.dataset.ex9AddQ);
+      const ti = Number(ex9Add.dataset.ex9AddIdx);
+      if (!state.answers.ex9[qi].includes(ti)) state.answers.ex9[qi].push(ti);
+      saveState();
+      renderApp();
+      return;
+    }
+    const ex9Rem = t.closest('[data-ex9-remove-q]');
+    if (ex9Rem) {
+      const qi = Number(ex9Rem.dataset.ex9RemoveQ);
+      const pos = Number(ex9Rem.dataset.ex9RemovePos);
+      state.answers.ex9[qi].splice(pos, 1);
+      saveState();
+      renderApp();
+      return;
+    }
+    const ex9Clr = t.closest('[data-ex9-clear]');
+    if (ex9Clr) {
+      state.answers.ex9[Number(ex9Clr.dataset.ex9Clear)] = [];
+      saveState();
+      renderApp();
+      return;
+    }
+
+    // Ex 10 tap-to-match
+    const ex10Chip = t.closest('[data-ex10-chip]');
+    if (ex10Chip) {
+      const w = ex10Chip.dataset.ex10Chip;
+      if (sel.ex10Slot !== null) {
+        state.answers.ex10[sel.ex10Slot] = w;
+        sel.ex10Slot = null; sel.ex10Chip = null;
+        saveState();
+      } else {
+        sel.ex10Chip = sel.ex10Chip === w ? null : w;
+      }
+      renderApp();
+      return;
+    }
+    const ex10Slot = t.closest('[data-ex10-slot]');
+    if (ex10Slot) {
+      const i = Number(ex10Slot.dataset.ex10Slot);
+      if (sel.ex10Chip) {
+        state.answers.ex10[i] = sel.ex10Chip;
+        sel.ex10Chip = null; sel.ex10Slot = null;
+        saveState();
+      } else if (state.answers.ex10[i]) {
+        state.answers.ex10[i] = '';
+        saveState();
+      } else {
+        sel.ex10Slot = sel.ex10Slot === i ? null : i;
+      }
+      renderApp();
+      return;
+    }
+
+    // Full-page finish
+    if (t.id === 'fullPageFinishBtn') {
+      for (let i = 1; i <= 10; i++) {
+        if (isAttempted(i) && !state.checked[i]) state.checked[i] = true;
+      }
+      state.activeEx = 'results';
+      saveState();
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+
+    // Results actions
+    if (t.id === 'resShareTgBtn' || t.id === 'pngShareTgBtn') { shareToTelegram(); return; }
+    if (t.id === 'resDownloadPngBtn') { triggerDownloadPng(); return; }
+    if (t.id === 'resCopyBtn') { copyText(buildSummaryText(), false); return; }
+    if (t.id === 'resPrintBtn') { window.print(); return; }
+    if (t.id === 'resFlashcardsBtn') { openTipsModal('cards'); return; }
+    if (t.id === 'resMoreTipsBtn') { openTipsModal('tips'); return; }
+    if (t.id === 'resRetryAllBtn') {
+      let firstWeak = 1;
+      for (let i = 1; i <= 10; i++) {
+        const sc = scoreEx(i);
+        if (sc.score < sc.total) {
+          retryMistakesFor(i);
+          if (firstWeak === 1 && scoreEx(1).score === 8) firstWeak = i;
+        }
+      }
+      state.activeEx = firstWeak;
+      saveState();
+      renderApp();
+      showToast('Mistakes cleared! Let’s try again.');
+      return;
+    }
+    if (t.id === 'resStartFreshBtn') {
+      if (t.dataset.confirmed === 'yes') {
+        state = defaultState();
+        saveState();
+        renderApp();
+        showToast('All progress cleared.');
+      } else {
+        t.dataset.confirmed = 'yes';
+        t.textContent = 'Tap again to confirm Reset All';
+        setTimeout(() => {
+          if (t) { t.dataset.confirmed = ''; t.textContent = 'Start Fresh (Reset All)'; }
+        }, 3500);
+      }
+      return;
+    }
+
+    // Study Tips modal tabs & flashcards
+    const tabBtn = t.closest('[data-tab]');
+    if (tabBtn) { switchTipsTab(tabBtn.dataset.tab); return; }
+    const fcFilterBtn = t.closest('[data-fc-filter]');
+    if (fcFilterBtn) { filterFlashcards(fcFilterBtn.dataset.fcFilter); return; }
+    if (t.id === 'fcShuffleBtn') {
+      fcDeck = fcDeck.slice().sort(() => Math.random() - 0.5);
+      fcIdx = 0; fcFlipped = false;
+      renderFlashcardsTab();
+      return;
+    }
+    if (t.id === 'fcPrevBtn') {
+      fcIdx = (fcIdx - 1 + fcDeck.length) % fcDeck.length; fcFlipped = false;
+      renderFlashcardsTab();
+      return;
+    }
+    if (t.id === 'fcNextBtn') {
+      fcIdx = (fcIdx + 1) % fcDeck.length; fcFlipped = false;
+      renderFlashcardsTab();
+      return;
+    }
+    if (t.id === 'fcFlipBtn' || t.closest('#flashcardEl')) {
+      fcFlipped = !fcFlipped;
+      const el = document.getElementById('flashcardEl');
+      if (el) el.classList.toggle('flipped', fcFlipped);
+      return;
+    }
+  });
+
+  // Text input bindings (save live without losing focus)
+  document.addEventListener('input', e => {
+    const t = e.target;
+    if (t.dataset.ex6Idx !== undefined) {
+      state.answers.ex6[Number(t.dataset.ex6Idx)] = t.value;
+      saveState();
+    } else if (t.dataset.ex7InputSent !== undefined) {
+      const si = Number(t.dataset.ex7InputSent);
+      const ti = Number(t.dataset.ex7InputTok);
+      if (!state.answers.ex7[si]) state.answers.ex7[si] = {};
+      state.answers.ex7[si][ti] = t.value;
+      saveState();
+    } else if (t.dataset.ex8Idx !== undefined) {
+      state.answers.ex8[Number(t.dataset.ex8Idx)] = t.value;
+      saveState();
+    }
+  });
+
+  /* Header & Welcome controls */
+  document.getElementById('themeBtn').addEventListener('click', () => {
+    state.theme = state.theme === 'dark' ? 'light' : 'dark';
+    saveState();
+    updateHeader();
+  });
+  document.getElementById('viewModeBtn').addEventListener('click', () => {
+    state.viewMode = state.viewMode === 'focus' ? 'full' : 'focus';
+    if (state.activeEx === 'results') state.activeEx = 1;
+    saveState();
+    renderApp();
+  });
+  document.getElementById('tipsBtn').addEventListener('click', () => openTipsModal('tips'));
+  document.getElementById('audioToggleBtn').addEventListener('click', () => {
+    document.getElementById('audioBar').classList.toggle('hidden');
+  });
+  document.getElementById('stopAudioBtn').addEventListener('click', () => {
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    if (activeSpeakBtn) activeSpeakBtn.classList.remove('speaking');
+  });
+  document.getElementById('voiceSelect').addEventListener('change', e => {
+    state.voiceURI = e.target.value;
+    const found = availableVoices.find(x => x.voice.voiceURI === state.voiceURI);
+    if (found) document.getElementById('voiceBadge').textContent = found.info.badge;
+    saveState();
+  });
+  document.querySelectorAll('.speed-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.voiceRate = Number(btn.dataset.speed);
+      document.querySelectorAll('.speed-btn').forEach(b => b.classList.toggle('active', b === btn));
+      saveState();
+    });
+  });
+
+  // Name editing
+  document.getElementById('studentNameBtn').addEventListener('click', () => {
+    document.getElementById('modalNameInput').value = state.studentName || '';
+    document.getElementById('nameModal').classList.remove('hidden');
+    setTimeout(() => document.getElementById('modalNameInput').focus(), 50);
+  });
+  document.getElementById('modalNameSaveBtn').addEventListener('click', () => {
+    state.studentName = document.getElementById('modalNameInput').value.trim();
+    state.welcomeCollapsed = true;
+    saveState();
+    document.getElementById('nameModal').classList.add('hidden');
+    renderApp();
+    showToast('Name saved!');
+  });
+  document.getElementById('welcomeSaveBtn').addEventListener('click', () => {
+    const val = document.getElementById('welcomeNameInput').value.trim();
+    if (val) state.studentName = val;
+    state.welcomeCollapsed = true;
+    saveState();
+    updateHeader();
+    showToast(val ? `Welcome, ${val}!` : 'Let’s begin!');
+  });
+  document.getElementById('welcomeDismissBtn').addEventListener('click', () => {
+    state.welcomeCollapsed = true;
+    saveState();
+    updateHeader();
+  });
+
+  // Initial render
+  document.getElementById('welcomeNameInput').value = state.studentName || '';
+  document.querySelectorAll('.speed-btn').forEach(b => {
+    b.classList.toggle('active', Number(b.dataset.speed) === (state.voiceRate || 1));
+  });
+  renderApp();
+})();
+</script>
+</body>
+</html>

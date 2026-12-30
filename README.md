@@ -1,4 +1,5 @@
 # Mindset for IELTS – Unit 2: Grammar & Vocabulary
+![Mindset for IELTS – Unit 2: Grammar & Vocabulary](preview.jpg)
 
 An interactive, single-file, offline-ready HTML5 web application for practicing **Unit 2: Grammar & Vocabulary** (Towns, Countryside, Housing & Past Simple). Built with embedded CSS and vanilla JavaScript and zero external dependencies so it runs smoothly on desktop, mobile browsers, GitHub Pages, and Telegram's in-app browser.
 
